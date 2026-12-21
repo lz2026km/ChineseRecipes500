@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="唐代">
+  <defs><linearGradient id="gera_1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b4513"/><stop offset="1" stop-color="#F0D9A8"/></linearGradient></defs>
+  <rect width="480" height="320" rx="18" fill="url(#gera_1)"/>
+  <g opacity=".18" stroke="#fff" fill="none" stroke-width="2"><circle cx="240" cy="160" r="105"/><circle cx="240" cy="160" r="82"/><circle cx="240" cy="160" r="59"/></g>
+  <text x="240" y="140" font-size="82" text-anchor="middle">🏮</text>
+  <text x="240" y="214" font-size="30" font-weight="700" fill="#fff" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">唐代</text>
+  <text x="240" y="250" font-size="15" fill="#fff" opacity=".85" text-anchor="middle" font-family="PingFang SC,Microsoft YaHei,sans-serif">朝代风味</text>
+  <rect x="1" y="1" width="478" height="318" rx="18" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

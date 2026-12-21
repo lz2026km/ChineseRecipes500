@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="中华美食千百道">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2A1E16"/><stop offset="1" stop-color="#7B3F2E"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#E8D5C4"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(256 256) scale(.72) translate(-256 -256)">
+    <ellipse cx="256" cy="330" rx="180" ry="46" fill="#000" opacity=".25"/>
+    <ellipse cx="256" cy="310" rx="172" ry="52" fill="url(#bowl)"/>
+    <ellipse cx="256" cy="300" rx="140" ry="37" fill="#FFFDF8"/>
+    <ellipse cx="256" cy="294" rx="120" ry="32" fill="#C8553D"/>
+    <path d="M156 292 q28-48 68-34 q22-38 64-18 q30-32 68 8 q36-4 44 38 q-124 28-244 6Z" fill="#E8A87C"/>
+    <g stroke="#fff" stroke-opacity=".6" stroke-width="6" fill="none" stroke-linecap="round">
+      <path d="M206 252 q-14-38 6-70"/><path d="M262 244 q-12-44 10-78"/><path d="M318 252 q-8-36 14-60"/>
+    </g>
+  </g>
+</svg>

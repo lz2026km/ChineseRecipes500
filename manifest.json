@@ -1,0 +1,16 @@
+{
+  "name": "中华美食千百道",
+  "short_name": "中华美食",
+  "description": "2282 道中华传统菜谱，按省份、城市、县区、镇街、朝代、食材、菜系、节气与功效检索。",
+  "lang": "zh-CN",
+  "start_url": "./chinese_recipes_500.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FDF6EC",
+  "theme_color": "#C8553D",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

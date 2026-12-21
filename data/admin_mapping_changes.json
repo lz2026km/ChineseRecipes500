@@ -1,0 +1,4050 @@
+[
+ {
+  "id": "r628",
+  "name": "眉山东坡肘子",
+  "before": {
+   "province": "四川",
+   "city": "眉山",
+   "county": "东坡区"
+  },
+  "after": {
+   "province": "四川省",
+   "city": "眉山市",
+   "county": "东坡区"
+  },
+  "code": "511402"
+ },
+ {
+  "id": "r655",
+  "name": "梁溪脆鳝",
+  "before": {
+   "province": "江苏",
+   "city": "无锡",
+   "county": "梁溪区"
+  },
+  "after": {
+   "province": "江苏省",
+   "city": "无锡市",
+   "county": "梁溪区"
+  },
+  "code": "320213"
+ },
+ {
+  "id": "r679",
+  "name": "沙县小吃拌面",
+  "before": {
+   "province": "福建",
+   "city": "三明",
+   "county": "沙县区"
+  },
+  "after": {
+   "province": "福建省",
+   "city": "三明市",
+   "county": "沙县区"
+  },
+  "code": "350405"
+ },
+ {
+  "id": "r692",
+  "name": "徽州毛豆腐",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "徽州区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "徽州区"
+  },
+  "code": "341004"
+ },
+ {
+  "id": "r695",
+  "name": "绩溪粉丝",
+  "before": {
+   "province": "安徽",
+   "city": "宣城",
+   "county": "绩溪县"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "宣城市",
+   "county": "绩溪县"
+  },
+  "code": "341824"
+ },
+ {
+  "id": "r696",
+  "name": "黄山炖鸽",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "黄山区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "黄山区"
+  },
+  "code": "341003"
+ },
+ {
+  "id": "r700",
+  "name": "徽州刀板香",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "徽州区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "徽州区"
+  },
+  "code": "341004"
+ },
+ {
+  "id": "r820",
+  "name": "徽州馃",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "徽州区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "徽州区"
+  },
+  "code": "341004"
+ },
+ {
+  "id": "r836",
+  "name": "黄山石耳",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "黄山区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "黄山区"
+  },
+  "code": "341003"
+ },
+ {
+  "id": "r841",
+  "name": "博山豆腐箱",
+  "before": {
+   "province": "山东",
+   "city": "淄博",
+   "county": "博山区"
+  },
+  "after": {
+   "province": "山东省",
+   "city": "淄博市",
+   "county": "博山区"
+  },
+  "code": "370304"
+ },
+ {
+  "id": "818",
+  "name": "河西肺",
+  "before": {
+   "province": "天津",
+   "city": "河西",
+   "county": ""
+  },
+  "after": {
+   "province": "天津市",
+   "city": "",
+   "county": "河西区"
+  },
+  "code": "120103"
+ },
+ {
+  "id": "848",
+  "name": "麒麟脯",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "麒麟区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "麒麟区"
+  },
+  "code": "530302"
+ },
+ {
+  "id": "871",
+  "name": "麒麟玉书",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "麒麟区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "麒麟区"
+  },
+  "code": "530302"
+ },
+ {
+  "id": "892",
+  "name": "同心生结脯",
+  "before": {
+   "province": "宁夏自治区",
+   "city": "吴忠",
+   "county": "同心县"
+  },
+  "after": {
+   "province": "宁夏回族自治区",
+   "city": "吴忠市",
+   "county": "同心县"
+  },
+  "code": "640324"
+ },
+ {
+  "id": "904",
+  "name": "凤凰胎",
+  "before": {
+   "province": "湖南",
+   "city": "湘西",
+   "county": "凤凰县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "湘西土家族苗族自治州",
+   "county": "凤凰县"
+  },
+  "code": "433123"
+ },
+ {
+  "id": "997",
+  "name": "进贤菜",
+  "before": {
+   "province": "江西",
+   "city": "南昌",
+   "county": "进贤县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "南昌市",
+   "county": "进贤县"
+  },
+  "code": "360124"
+ },
+ {
+  "id": "n005",
+  "name": "蓬莱小面",
+  "before": {
+   "province": "山东",
+   "city": "烟台",
+   "county": "蓬莱区"
+  },
+  "after": {
+   "province": "山东省",
+   "city": "烟台市",
+   "county": "蓬莱区"
+  },
+  "code": "370614"
+ },
+ {
+  "id": "n080",
+  "name": "西湖藕粉",
+  "before": {
+   "province": "浙江",
+   "city": "杭州",
+   "county": "西湖区"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "杭州市",
+   "county": "西湖区"
+  },
+  "code": "330106"
+ },
+ {
+  "id": "n082",
+  "name": "临安山核桃",
+  "before": {
+   "province": "浙江",
+   "city": "杭州",
+   "county": "临安区"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "杭州市",
+   "county": "临安区"
+  },
+  "code": "330112"
+ },
+ {
+  "id": "n083",
+  "name": "诸暨香榧",
+  "before": {
+   "province": "浙江",
+   "city": "绍兴",
+   "county": "诸暨市"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "绍兴市",
+   "county": "诸暨市"
+  },
+  "code": "330681"
+ },
+ {
+  "id": "n090",
+  "name": "东安鸡",
+  "before": {
+   "province": "湖南",
+   "city": "永州",
+   "county": "东安县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "永州市",
+   "county": "东安县"
+  },
+  "code": "431122"
+ },
+ {
+  "id": "n109",
+  "name": "徽州一品锅",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "徽州区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "徽州区"
+  },
+  "code": "341004"
+ },
+ {
+  "id": "n110",
+  "name": "黄山双石",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "黄山区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "黄山区"
+  },
+  "code": "341003"
+ },
+ {
+  "id": "n112",
+  "name": "屯溪烧饼",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "屯溪区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "屯溪区"
+  },
+  "code": "341002"
+ },
+ {
+  "id": "n113",
+  "name": "徽州圆子",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "徽州区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "徽州区"
+  },
+  "code": "341004"
+ },
+ {
+  "id": "n115",
+  "name": "绩溪挞粿",
+  "before": {
+   "province": "安徽",
+   "city": "宣城",
+   "county": "绩溪县"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "宣城市",
+   "county": "绩溪县"
+  },
+  "code": "341824"
+ },
+ {
+  "id": "n119",
+  "name": "黄山烧饼",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "黄山区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "黄山区"
+  },
+  "code": "341003"
+ },
+ {
+  "id": "n121",
+  "name": "徽州贡菊",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "徽州区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "徽州区"
+  },
+  "code": "341004"
+ },
+ {
+  "id": "n124",
+  "name": "徽州臭豆腐",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "徽州区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "徽州区"
+  },
+  "code": "341004"
+ },
+ {
+  "id": "n152",
+  "name": "武昌鱼",
+  "before": {
+   "province": "湖北",
+   "city": "武汉",
+   "county": "武昌区"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "武汉市",
+   "county": "武昌区"
+  },
+  "code": "420106"
+ },
+ {
+  "id": "n167",
+  "name": "固始鹅块",
+  "before": {
+   "province": "河南",
+   "city": "信阳",
+   "county": "固始县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "信阳市",
+   "county": "固始县"
+  },
+  "code": "411525"
+ },
+ {
+  "id": "n168",
+  "name": "南昌拌粉",
+  "before": {
+   "province": "江西",
+   "city": "南昌",
+   "county": "南昌县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "南昌市",
+   "county": "南昌县"
+  },
+  "code": "360121"
+ },
+ {
+  "id": "n170",
+  "name": "鄱阳湖鱼头",
+  "before": {
+   "province": "江西",
+   "city": "上饶",
+   "county": "鄱阳县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "上饶市",
+   "county": "鄱阳县"
+  },
+  "code": "361128"
+ },
+ {
+  "id": "n171",
+  "name": "井冈山烟笋",
+  "before": {
+   "province": "江西",
+   "city": "吉安",
+   "county": "井冈山市"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "吉安市",
+   "county": "井冈山市"
+  },
+  "code": "360881"
+ },
+ {
+  "id": "n178",
+  "name": "宣威火腿",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "宣威市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "宣威市"
+  },
+  "code": "530381"
+ },
+ {
+  "id": "n199",
+  "name": "花溪牛肉粉",
+  "before": {
+   "province": "贵州",
+   "city": "贵阳",
+   "county": "花溪区"
+  },
+  "after": {
+   "province": "贵州省",
+   "city": "贵阳市",
+   "county": "花溪区"
+  },
+  "code": "520111"
+ },
+ {
+  "id": "p050",
+  "name": "承德御土荷叶鸡",
+  "before": {
+   "province": "河北",
+   "city": "承德",
+   "county": "承德县"
+  },
+  "after": {
+   "province": "河北省",
+   "city": "承德市",
+   "county": "承德县"
+  },
+  "code": "130821"
+ },
+ {
+  "id": "p053",
+  "name": "正定八大碗",
+  "before": {
+   "province": "河北",
+   "city": "石家庄",
+   "county": "正定县"
+  },
+  "after": {
+   "province": "河北省",
+   "city": "石家庄市",
+   "county": "正定县"
+  },
+  "code": "130123"
+ },
+ {
+  "id": "p056",
+  "name": "香河肉饼",
+  "before": {
+   "province": "河北",
+   "city": "廊坊",
+   "county": "香河县"
+  },
+  "after": {
+   "province": "河北省",
+   "city": "廊坊市",
+   "county": "香河县"
+  },
+  "code": "131024"
+ },
+ {
+  "id": "p068",
+  "name": "平遥牛肉",
+  "before": {
+   "province": "山西",
+   "city": "晋中",
+   "county": "平遥县"
+  },
+  "after": {
+   "province": "山西省",
+   "city": "晋中市",
+   "county": "平遥县"
+  },
+  "code": "140728"
+ },
+ {
+  "id": "p069",
+  "name": "太谷饼",
+  "before": {
+   "province": "山西",
+   "city": "晋中",
+   "county": "太谷区"
+  },
+  "after": {
+   "province": "山西省",
+   "city": "晋中市",
+   "county": "太谷区"
+  },
+  "code": "140703"
+ },
+ {
+  "id": "p070",
+  "name": "闻喜煮饼",
+  "before": {
+   "province": "山西",
+   "city": "运城",
+   "county": "闻喜县"
+  },
+  "after": {
+   "province": "山西省",
+   "city": "运城市",
+   "county": "闻喜县"
+  },
+  "code": "140823"
+ },
+ {
+  "id": "p080",
+  "name": "原平锅魁",
+  "before": {
+   "province": "山西",
+   "city": "忻州",
+   "county": "原平市"
+  },
+  "after": {
+   "province": "山西省",
+   "city": "忻州市",
+   "county": "原平市"
+  },
+  "code": "140981"
+ },
+ {
+  "id": "p086",
+  "name": "博山酥锅",
+  "before": {
+   "province": "山东",
+   "city": "淄博",
+   "county": "博山区"
+  },
+  "after": {
+   "province": "山东省",
+   "city": "淄博市",
+   "county": "博山区"
+  },
+  "code": "370304"
+ },
+ {
+  "id": "p087",
+  "name": "周村烧饼",
+  "before": {
+   "province": "山东",
+   "city": "淄博",
+   "county": "周村区"
+  },
+  "after": {
+   "province": "山东省",
+   "city": "淄博市",
+   "county": "周村区"
+  },
+  "code": "370306"
+ },
+ {
+  "id": "p089",
+  "name": "黄河口大闸蟹",
+  "before": {
+   "province": "山东",
+   "city": "东营",
+   "county": "河口区"
+  },
+  "after": {
+   "province": "山东省",
+   "city": "东营市",
+   "county": "河口区"
+  },
+  "code": "370503"
+ },
+ {
+  "id": "p099",
+  "name": "莱芜烧饼",
+  "before": {
+   "province": "山东",
+   "city": "济南",
+   "county": "莱芜区"
+  },
+  "after": {
+   "province": "山东省",
+   "city": "济南市",
+   "county": "莱芜区"
+  },
+  "code": "370116"
+ },
+ {
+  "id": "p111",
+  "name": "高邮咸鸭蛋",
+  "before": {
+   "province": "江苏",
+   "city": "扬州",
+   "county": "高邮市"
+  },
+  "after": {
+   "province": "江苏省",
+   "city": "扬州市",
+   "county": "高邮市"
+  },
+  "code": "321084"
+ },
+ {
+  "id": "p112",
+  "name": "兴化鱼圆",
+  "before": {
+   "province": "江苏",
+   "city": "泰州",
+   "county": "兴化市"
+  },
+  "after": {
+   "province": "江苏省",
+   "city": "泰州市",
+   "county": "兴化市"
+  },
+  "code": "321281"
+ },
+ {
+  "id": "p116",
+  "name": "淮安平桥豆腐",
+  "before": {
+   "province": "江苏",
+   "city": "淮安",
+   "county": "淮安区"
+  },
+  "after": {
+   "province": "江苏省",
+   "city": "淮安市",
+   "county": "淮安区"
+  },
+  "code": "320803"
+ },
+ {
+  "id": "p119",
+  "name": "连云港海鲜",
+  "before": {
+   "province": "江苏",
+   "city": "连云港",
+   "county": "连云区"
+  },
+  "after": {
+   "province": "江苏省",
+   "city": "连云港市",
+   "county": "连云区"
+  },
+  "code": "320703"
+ },
+ {
+  "id": "p134",
+  "name": "缙云烧饼",
+  "before": {
+   "province": "浙江",
+   "city": "丽水",
+   "county": "缙云县"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "丽水市",
+   "county": "缙云县"
+  },
+  "code": "331122"
+ },
+ {
+  "id": "p137",
+  "name": "西湖莼菜汤",
+  "before": {
+   "province": "浙江",
+   "city": "杭州",
+   "county": "西湖区"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "杭州市",
+   "county": "西湖区"
+  },
+  "code": "330106"
+ },
+ {
+  "id": "p138",
+  "name": "建德豆腐包",
+  "before": {
+   "province": "浙江",
+   "city": "杭州",
+   "county": "建德市"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "杭州市",
+   "county": "建德市"
+  },
+  "code": "330182"
+ },
+ {
+  "id": "p139",
+  "name": "富阳龙门面筋",
+  "before": {
+   "province": "浙江",
+   "city": "杭州",
+   "county": "富阳区"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "杭州市",
+   "county": "富阳区"
+  },
+  "code": "330111"
+ },
+ {
+  "id": "p140",
+  "name": "余姚榨菜",
+  "before": {
+   "province": "浙江",
+   "city": "宁波",
+   "county": "余姚市"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "宁波市",
+   "county": "余姚市"
+  },
+  "code": "330281"
+ },
+ {
+  "id": "p151",
+  "name": "滁州琅琊酥糖",
+  "before": {
+   "province": "安徽",
+   "city": "滁州",
+   "county": "琅琊区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "滁州市",
+   "county": "琅琊区"
+  },
+  "code": "341102"
+ },
+ {
+  "id": "p169",
+  "name": "三明沙县小吃",
+  "before": {
+   "province": "福建",
+   "city": "三明",
+   "county": "沙县区"
+  },
+  "after": {
+   "province": "福建省",
+   "city": "三明市",
+   "county": "沙县区"
+  },
+  "code": "350405"
+ },
+ {
+  "id": "p170",
+  "name": "永安粿条",
+  "before": {
+   "province": "福建",
+   "city": "三明",
+   "county": "永安市"
+  },
+  "after": {
+   "province": "福建省",
+   "city": "三明市",
+   "county": "永安市"
+  },
+  "code": "350481"
+ },
+ {
+  "id": "p172",
+  "name": "建瓯板鸭",
+  "before": {
+   "province": "福建",
+   "city": "南平",
+   "county": "建瓯市"
+  },
+  "after": {
+   "province": "福建省",
+   "city": "南平市",
+   "county": "建瓯市"
+  },
+  "code": "350783"
+ },
+ {
+  "id": "p174",
+  "name": "长汀豆腐干",
+  "before": {
+   "province": "福建",
+   "city": "龙岩",
+   "county": "长汀县"
+  },
+  "after": {
+   "province": "福建省",
+   "city": "龙岩市",
+   "county": "长汀县"
+  },
+  "code": "350821"
+ },
+ {
+  "id": "p175",
+  "name": "福鼎肉片",
+  "before": {
+   "province": "福建",
+   "city": "宁德",
+   "county": "福鼎市"
+  },
+  "after": {
+   "province": "福建省",
+   "city": "宁德市",
+   "county": "福鼎市"
+  },
+  "code": "350982"
+ },
+ {
+  "id": "p182",
+  "name": "深圳光明乳鸽",
+  "before": {
+   "province": "广东",
+   "city": "深圳",
+   "county": "光明区"
+  },
+  "after": {
+   "province": "广东省",
+   "city": "深圳市",
+   "county": "光明区"
+  },
+  "code": "440311"
+ },
+ {
+  "id": "p185",
+  "name": "顺德鱼生",
+  "before": {
+   "province": "广东",
+   "city": "佛山",
+   "county": "顺德区"
+  },
+  "after": {
+   "province": "广东省",
+   "city": "佛山市",
+   "county": "顺德区"
+  },
+  "code": "440606"
+ },
+ {
+  "id": "p187",
+  "name": "南雄板鸭",
+  "before": {
+   "province": "广东",
+   "city": "韶关",
+   "county": "南雄市"
+  },
+  "after": {
+   "province": "广东省",
+   "city": "韶关市",
+   "county": "南雄市"
+  },
+  "code": "440282"
+ },
+ {
+  "id": "p191",
+  "name": "化州牛杂",
+  "before": {
+   "province": "广东",
+   "city": "茂名",
+   "county": "化州市"
+  },
+  "after": {
+   "province": "广东省",
+   "city": "茂名市",
+   "county": "化州市"
+  },
+  "code": "440982"
+ },
+ {
+  "id": "p201",
+  "name": "长沙臭豆腐",
+  "before": {
+   "province": "湖南",
+   "city": "长沙",
+   "county": "长沙县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "长沙市",
+   "county": "长沙县"
+  },
+  "code": "430121"
+ },
+ {
+  "id": "p211",
+  "name": "防城港海鲜粉",
+  "before": {
+   "province": "广西自治区",
+   "city": "防城港"
+  },
+  "after": {
+   "province": "广西壮族自治区",
+   "city": "防城港市",
+   "county": "防城区"
+  },
+  "code": "450603"
+ },
+ {
+  "id": "p220",
+  "name": "文昌鸡",
+  "before": {
+   "province": "海南",
+   "city": "省直辖县级行政区划",
+   "county": "文昌市"
+  },
+  "after": {
+   "province": "海南省",
+   "city": "省直辖县级行政区划",
+   "county": "文昌市"
+  },
+  "code": "469005"
+ },
+ {
+  "id": "p231",
+  "name": "琼海杂粮",
+  "before": {
+   "province": "海南",
+   "city": "省直辖县级行政区划",
+   "county": "琼海市"
+  },
+  "after": {
+   "province": "海南省",
+   "city": "省直辖县级行政区划",
+   "county": "琼海市"
+  },
+  "code": "469002"
+ },
+ {
+  "id": "p232",
+  "name": "定安粽子",
+  "before": {
+   "province": "海南",
+   "city": "省直辖县级行政区划",
+   "county": "定安县"
+  },
+  "after": {
+   "province": "海南省",
+   "city": "省直辖县级行政区划",
+   "county": "定安县"
+  },
+  "code": "469021"
+ },
+ {
+  "id": "p233",
+  "name": "五指山野菜",
+  "before": {
+   "province": "海南",
+   "city": "省直辖县级行政区划",
+   "county": "五指山市"
+  },
+  "after": {
+   "province": "海南省",
+   "city": "省直辖县级行政区划",
+   "county": "五指山市"
+  },
+  "code": "469001"
+ },
+ {
+  "id": "p243",
+  "name": "万州烤鱼",
+  "before": {
+   "province": "重庆",
+   "city": "万州",
+   "county": ""
+  },
+  "after": {
+   "province": "重庆市",
+   "city": "",
+   "county": "万州区"
+  },
+  "code": "500101"
+ },
+ {
+  "id": "p244",
+  "name": "黔江鸡杂",
+  "before": {
+   "province": "重庆",
+   "city": "黔江",
+   "county": ""
+  },
+  "after": {
+   "province": "重庆市",
+   "city": "",
+   "county": "黔江区"
+  },
+  "code": "500114"
+ },
+ {
+  "id": "p256",
+  "name": "重庆合川肉片",
+  "before": {
+   "province": "重庆",
+   "city": "合川",
+   "county": ""
+  },
+  "after": {
+   "province": "重庆市",
+   "city": "",
+   "county": "合川区"
+  },
+  "code": "500117"
+ },
+ {
+  "id": "p257",
+  "name": "重庆江津米花糖",
+  "before": {
+   "province": "重庆",
+   "city": "江津",
+   "county": ""
+  },
+  "after": {
+   "province": "重庆市",
+   "city": "",
+   "county": "江津区"
+  },
+  "code": "500116"
+ },
+ {
+  "id": "p258",
+  "name": "重庆武隆羊肉",
+  "before": {
+   "province": "重庆",
+   "city": "武隆",
+   "county": ""
+  },
+  "after": {
+   "province": "重庆市",
+   "city": "",
+   "county": "武隆区"
+  },
+  "code": "500156"
+ },
+ {
+  "id": "p273",
+  "name": "广安盐皮蛋",
+  "before": {
+   "province": "四川",
+   "city": "广安",
+   "county": "广安区"
+  },
+  "after": {
+   "province": "四川省",
+   "city": "广安市",
+   "county": "广安区"
+  },
+  "code": "511602"
+ },
+ {
+  "id": "p277",
+  "name": "阿坝牦牛肉",
+  "before": {
+   "province": "四川",
+   "city": "阿坝",
+   "county": "阿坝县"
+  },
+  "after": {
+   "province": "四川省",
+   "city": "阿坝藏族羌族自治州",
+   "county": "阿坝县"
+  },
+  "code": "513231"
+ },
+ {
+  "id": "p278",
+  "name": "甘孜酥油茶",
+  "before": {
+   "province": "四川",
+   "city": "甘孜",
+   "county": "甘孜县"
+  },
+  "after": {
+   "province": "四川省",
+   "city": "甘孜藏族自治州",
+   "county": "甘孜县"
+  },
+  "code": "513328"
+ },
+ {
+  "id": "p290",
+  "name": "廊坊香河肉饼",
+  "before": {
+   "province": "河北",
+   "city": "廊坊",
+   "county": "香河县"
+  },
+  "after": {
+   "province": "河北省",
+   "city": "廊坊市",
+   "county": "香河县"
+  },
+  "code": "131024"
+ },
+ {
+  "id": "p291",
+  "name": "稷山麻花",
+  "before": {
+   "province": "山西",
+   "city": "运城",
+   "county": "稷山县"
+  },
+  "after": {
+   "province": "山西省",
+   "city": "运城市",
+   "county": "稷山县"
+  },
+  "code": "140824"
+ },
+ {
+  "id": "p304",
+  "name": "慈溪杨梅",
+  "before": {
+   "province": "浙江",
+   "city": "宁波",
+   "county": "慈溪市"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "宁波市",
+   "county": "慈溪市"
+  },
+  "code": "330282"
+ },
+ {
+  "id": "p305",
+  "name": "奉化芋艿头",
+  "before": {
+   "province": "浙江",
+   "city": "宁波",
+   "county": "奉化区"
+  },
+  "after": {
+   "province": "浙江省",
+   "city": "宁波市",
+   "county": "奉化区"
+  },
+  "code": "330213"
+ },
+ {
+  "id": "p309",
+  "name": "黄山徽州毛豆腐",
+  "before": {
+   "province": "安徽",
+   "city": "黄山",
+   "county": "黄山区"
+  },
+  "after": {
+   "province": "安徽省",
+   "city": "黄山市",
+   "county": "黄山区"
+  },
+  "code": "341003"
+ },
+ {
+  "id": "p322",
+  "name": "老边饺子",
+  "before": {
+   "province": "辽宁",
+   "city": "营口",
+   "county": "老边区"
+  },
+  "after": {
+   "province": "辽宁省",
+   "city": "营口市",
+   "county": "老边区"
+  },
+  "code": "210811"
+ },
+ {
+  "id": "p326",
+  "name": "海城馅饼",
+  "before": {
+   "province": "辽宁",
+   "city": "鞍山",
+   "county": "海城市"
+  },
+  "after": {
+   "province": "辽宁省",
+   "city": "鞍山市",
+   "county": "海城市"
+  },
+  "code": "210381"
+ },
+ {
+  "id": "p333",
+  "name": "抚顺麻辣拌",
+  "before": {
+   "province": "辽宁",
+   "city": "抚顺",
+   "county": "抚顺县"
+  },
+  "after": {
+   "province": "辽宁省",
+   "city": "抚顺市",
+   "county": "抚顺县"
+  },
+  "code": "210421"
+ },
+ {
+  "id": "p334",
+  "name": "铁岭火勺",
+  "before": {
+   "province": "辽宁",
+   "city": "铁岭",
+   "county": "铁岭县"
+  },
+  "after": {
+   "province": "辽宁省",
+   "city": "铁岭市",
+   "county": "铁岭县"
+  },
+  "code": "211221"
+ },
+ {
+  "id": "p335",
+  "name": "朝阳炖肠",
+  "before": {
+   "province": "辽宁",
+   "city": "朝阳",
+   "county": "朝阳县"
+  },
+  "after": {
+   "province": "辽宁省",
+   "city": "朝阳市",
+   "county": "朝阳县"
+  },
+  "code": "211321"
+ },
+ {
+  "id": "p351",
+  "name": "通化葡萄酒",
+  "before": {
+   "province": "吉林",
+   "city": "通化",
+   "county": "通化县"
+  },
+  "after": {
+   "province": "吉林省",
+   "city": "通化市",
+   "county": "通化县"
+  },
+  "code": "220521"
+ },
+ {
+  "id": "p376",
+  "name": "五常大米饭",
+  "before": {
+   "province": "黑龙江",
+   "city": "哈尔滨",
+   "county": "五常市"
+  },
+  "after": {
+   "province": "黑龙江省",
+   "city": "哈尔滨市",
+   "county": "五常市"
+  },
+  "code": "230184"
+ },
+ {
+  "id": "p402",
+  "name": "南昌炒粉",
+  "before": {
+   "province": "江西",
+   "city": "南昌",
+   "county": "南昌县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "南昌市",
+   "county": "南昌县"
+  },
+  "code": "360121"
+ },
+ {
+  "id": "p408",
+  "name": "吉安炒粉",
+  "before": {
+   "province": "江西",
+   "city": "吉安",
+   "county": "吉安县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "吉安市",
+   "county": "吉安县"
+  },
+  "code": "360821"
+ },
+ {
+  "id": "p410",
+  "name": "瑞金牛肉汤",
+  "before": {
+   "province": "江西",
+   "city": "赣州",
+   "county": "瑞金市"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "赣州市",
+   "county": "瑞金市"
+  },
+  "code": "360781"
+ },
+ {
+  "id": "p411",
+  "name": "庐山石鸡",
+  "before": {
+   "province": "江西",
+   "city": "九江",
+   "county": "庐山市"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "九江市",
+   "county": "庐山市"
+  },
+  "code": "360483"
+ },
+ {
+  "id": "p412",
+  "name": "鄱阳湖银鱼",
+  "before": {
+   "province": "江西",
+   "city": "上饶",
+   "county": "鄱阳县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "上饶市",
+   "county": "鄱阳县"
+  },
+  "code": "361128"
+ },
+ {
+  "id": "p417",
+  "name": "弋阳年糕",
+  "before": {
+   "province": "江西",
+   "city": "上饶",
+   "county": "弋阳县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "上饶市",
+   "county": "弋阳县"
+  },
+  "code": "361126"
+ },
+ {
+  "id": "p418",
+  "name": "临川牛杂",
+  "before": {
+   "province": "江西",
+   "city": "抚州",
+   "county": "临川区"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "抚州市",
+   "county": "临川区"
+  },
+  "code": "361002"
+ },
+ {
+  "id": "p419",
+  "name": "丰城冻米糖",
+  "before": {
+   "province": "江西",
+   "city": "宜春",
+   "county": "丰城市"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "宜春市",
+   "county": "丰城市"
+  },
+  "code": "360981"
+ },
+ {
+  "id": "p420",
+  "name": "南昌瓦罐汤",
+  "before": {
+   "province": "江西",
+   "city": "南昌",
+   "county": "南昌县"
+  },
+  "after": {
+   "province": "江西省",
+   "city": "南昌市",
+   "county": "南昌县"
+  },
+  "code": "360121"
+ },
+ {
+  "id": "p425",
+  "name": "安阳扁粉菜",
+  "before": {
+   "province": "河南",
+   "city": "安阳",
+   "county": "安阳县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "安阳市",
+   "county": "安阳县"
+  },
+  "code": "410522"
+ },
+ {
+  "id": "p426",
+  "name": "新乡红焖羊肉",
+  "before": {
+   "province": "河南",
+   "city": "新乡",
+   "county": "新乡县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "新乡市",
+   "county": "新乡县"
+  },
+  "code": "410721"
+ },
+ {
+  "id": "p428",
+  "name": "濮阳壮馍",
+  "before": {
+   "province": "河南",
+   "city": "濮阳",
+   "county": "濮阳县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "濮阳市",
+   "county": "濮阳县"
+  },
+  "code": "410928"
+ },
+ {
+  "id": "p432",
+  "name": "驻马店确山凉粉",
+  "before": {
+   "province": "河南",
+   "city": "驻马店",
+   "county": "确山县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "驻马店市",
+   "county": "确山县"
+  },
+  "code": "411725"
+ },
+ {
+  "id": "p437",
+  "name": "安阳三熏",
+  "before": {
+   "province": "河南",
+   "city": "安阳",
+   "county": "安阳县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "安阳市",
+   "county": "安阳县"
+  },
+  "code": "410522"
+ },
+ {
+  "id": "p438",
+  "name": "新乡烧鸡",
+  "before": {
+   "province": "河南",
+   "city": "新乡",
+   "county": "新乡县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "新乡市",
+   "county": "新乡县"
+  },
+  "code": "410721"
+ },
+ {
+  "id": "p440",
+  "name": "濮阳糟鱼",
+  "before": {
+   "province": "河南",
+   "city": "濮阳",
+   "county": "濮阳县"
+  },
+  "after": {
+   "province": "河南省",
+   "city": "濮阳市",
+   "county": "濮阳县"
+  },
+  "code": "410928"
+ },
+ {
+  "id": "p445",
+  "name": "荆州鱼糕",
+  "before": {
+   "province": "湖北",
+   "city": "荆州",
+   "county": "荆州区"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "荆州市",
+   "county": "荆州区"
+  },
+  "code": "421003"
+ },
+ {
+  "id": "p446",
+  "name": "黄石港饼",
+  "before": {
+   "province": "湖北",
+   "city": "黄石",
+   "county": "黄石港区"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "黄石市",
+   "county": "黄石港区"
+  },
+  "code": "420202"
+ },
+ {
+  "id": "p452",
+  "name": "恩施炕土豆",
+  "before": {
+   "province": "湖北",
+   "city": "恩施",
+   "county": "恩施市"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "恩施土家族苗族自治州",
+   "county": "恩施市"
+  },
+  "code": "422801"
+ },
+ {
+  "id": "p458",
+  "name": "洪湖莲藕汤",
+  "before": {
+   "province": "湖北",
+   "city": "荆州",
+   "county": "洪湖市"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "荆州市",
+   "county": "洪湖市"
+  },
+  "code": "421083"
+ },
+ {
+  "id": "p459",
+  "name": "鄂州武昌鱼",
+  "before": {
+   "province": "湖北",
+   "city": "武汉",
+   "county": "武昌区"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "武汉市",
+   "county": "武昌区"
+  },
+  "code": "420106"
+ },
+ {
+  "id": "p461",
+  "name": "荆州锅盔",
+  "before": {
+   "province": "湖北",
+   "city": "荆州",
+   "county": "荆州区"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "荆州市",
+   "county": "荆州区"
+  },
+  "code": "421003"
+ },
+ {
+  "id": "p462",
+  "name": "长沙口味蟹",
+  "before": {
+   "province": "湖南",
+   "city": "长沙",
+   "county": "长沙县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "长沙市",
+   "county": "长沙县"
+  },
+  "code": "430121"
+ },
+ {
+  "id": "p463",
+  "name": "长沙米粉",
+  "before": {
+   "province": "湖南",
+   "city": "长沙",
+   "county": "长沙县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "长沙市",
+   "county": "长沙县"
+  },
+  "code": "430121"
+ },
+ {
+  "id": "p465",
+  "name": "津市牛肉粉",
+  "before": {
+   "province": "湖南",
+   "city": "常德",
+   "county": "津市市"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "常德市",
+   "county": "津市市"
+  },
+  "code": "430781"
+ },
+ {
+  "id": "p467",
+  "name": "衡阳鱼粉",
+  "before": {
+   "province": "湖南",
+   "city": "衡阳",
+   "county": "衡阳县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "衡阳市",
+   "county": "衡阳县"
+  },
+  "code": "430421"
+ },
+ {
+  "id": "p468",
+  "name": "邵阳猪血丸子",
+  "before": {
+   "province": "湖南",
+   "city": "邵阳",
+   "county": "邵阳县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "邵阳市",
+   "county": "邵阳县"
+  },
+  "code": "430523"
+ },
+ {
+  "id": "p471",
+  "name": "郴州临武鸭",
+  "before": {
+   "province": "湖南",
+   "city": "郴州",
+   "county": "临武县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "郴州市",
+   "county": "临武县"
+  },
+  "code": "431025"
+ },
+ {
+  "id": "p475",
+  "name": "衡阳唆螺",
+  "before": {
+   "province": "湖南",
+   "city": "衡阳",
+   "county": "衡阳县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "衡阳市",
+   "county": "衡阳县"
+  },
+  "code": "430421"
+ },
+ {
+  "id": "p476",
+  "name": "武冈卤菜",
+  "before": {
+   "province": "湖南",
+   "city": "邵阳",
+   "county": "武冈市"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "邵阳市",
+   "county": "武冈市"
+  },
+  "code": "430581"
+ },
+ {
+  "id": "p477",
+  "name": "岳阳虾饼",
+  "before": {
+   "province": "湖南",
+   "city": "岳阳",
+   "county": "岳阳县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "岳阳市",
+   "county": "岳阳县"
+  },
+  "code": "430621"
+ },
+ {
+  "id": "p479",
+  "name": "长沙糖油粑粑",
+  "before": {
+   "province": "湖南",
+   "city": "长沙",
+   "county": "长沙县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "长沙市",
+   "county": "长沙县"
+  },
+  "code": "430121"
+ },
+ {
+  "id": "p481",
+  "name": "邵阳米粉",
+  "before": {
+   "province": "湖南",
+   "city": "邵阳",
+   "county": "邵阳县"
+  },
+  "after": {
+   "province": "湖南省",
+   "city": "邵阳市",
+   "county": "邵阳县"
+  },
+  "code": "430523"
+ },
+ {
+  "id": "p487",
+  "name": "柳州融安滤粉",
+  "before": {
+   "province": "广西自治区",
+   "city": "柳州"
+  },
+  "after": {
+   "province": "广西壮族自治区",
+   "city": "柳州市",
+   "county": "融安县"
+  },
+  "code": "450224"
+ },
+ {
+  "id": "p493",
+  "name": "重庆城口老腊肉",
+  "before": {
+   "province": "重庆",
+   "city": "城口",
+   "county": ""
+  },
+  "after": {
+   "province": "重庆市",
+   "city": "",
+   "county": "城口县"
+  },
+  "code": "500229"
+ },
+ {
+  "id": "p494",
+  "name": "重庆奉节脐橙",
+  "before": {
+   "province": "重庆",
+   "city": "奉节",
+   "county": ""
+  },
+  "after": {
+   "province": "重庆市",
+   "city": "",
+   "county": "奉节县"
+  },
+  "code": "500236"
+ },
+ {
+  "id": "p501",
+  "name": "辽阳塔糖",
+  "before": {
+   "province": "辽宁",
+   "city": "辽阳",
+   "county": "辽阳县"
+  },
+  "after": {
+   "province": "辽宁省",
+   "city": "辽阳市",
+   "county": "辽阳县"
+  },
+  "code": "211021"
+ },
+ {
+  "id": "p513",
+  "name": "黑龙江杀猪菜",
+  "before": {
+   "province": "黑龙江",
+   "city": "齐齐哈尔",
+   "county": "龙江县"
+  },
+  "after": {
+   "province": "黑龙江省",
+   "city": "齐齐哈尔市",
+   "county": "龙江县"
+  },
+  "code": "230221"
+ },
+ {
+  "id": "p531",
+  "name": "恩施合渣",
+  "before": {
+   "province": "湖北",
+   "city": "恩施",
+   "county": "恩施市"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "恩施土家族苗族自治州",
+   "county": "恩施市"
+  },
+  "code": "422801"
+ },
+ {
+  "id": "p532",
+  "name": "神农架腊肉",
+  "before": {
+   "province": "湖北",
+   "city": "省直辖县级行政区划",
+   "county": "神农架林区"
+  },
+  "after": {
+   "province": "湖北省",
+   "city": "省直辖县级行政区划",
+   "county": "神农架林区"
+  },
+  "code": "429021"
+ },
+ {
+  "id": "p555",
+  "name": "凯里酸汤牛肉",
+  "before": {
+   "province": "贵州",
+   "city": "黔东南",
+   "county": "凯里市"
+  },
+  "after": {
+   "province": "贵州省",
+   "city": "黔东南苗族侗族自治州",
+   "county": "凯里市"
+  },
+  "code": "522601"
+ },
+ {
+  "id": "p562",
+  "name": "兴义羊肉粉",
+  "before": {
+   "province": "贵州",
+   "city": "黔西南",
+   "county": "兴义市"
+  },
+  "after": {
+   "province": "贵州省",
+   "city": "黔西南布依族苗族自治州",
+   "county": "兴义市"
+  },
+  "code": "522301"
+ },
+ {
+  "id": "p563",
+  "name": "水城羊肉粉",
+  "before": {
+   "province": "贵州",
+   "city": "六盘水",
+   "county": "水城区"
+  },
+  "after": {
+   "province": "贵州省",
+   "city": "六盘水市",
+   "county": "水城区"
+  },
+  "code": "520204"
+ },
+ {
+  "id": "p564",
+  "name": "雷山鱼酱",
+  "before": {
+   "province": "贵州",
+   "city": "黔东南",
+   "county": "雷山县"
+  },
+  "after": {
+   "province": "贵州省",
+   "city": "黔东南苗族侗族自治州",
+   "county": "雷山县"
+  },
+  "code": "522634"
+ },
+ {
+  "id": "p565",
+  "name": "从江香猪",
+  "before": {
+   "province": "贵州",
+   "city": "黔东南",
+   "county": "从江县"
+  },
+  "after": {
+   "province": "贵州省",
+   "city": "黔东南苗族侗族自治州",
+   "county": "从江县"
+  },
+  "code": "522633"
+ },
+ {
+  "id": "p572",
+  "name": "贵州花溪牛肉粉",
+  "before": {
+   "province": "贵州",
+   "city": "贵阳",
+   "county": "花溪区"
+  },
+  "after": {
+   "province": "贵州省",
+   "city": "贵阳市",
+   "county": "花溪区"
+  },
+  "code": "520111"
+ },
+ {
+  "id": "p575",
+  "name": "大理砂锅鱼",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "大理市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "大理市"
+  },
+  "code": "532901"
+ },
+ {
+  "id": "p577",
+  "name": "香格里拉牦牛肉",
+  "before": {
+   "province": "云南",
+   "city": "迪庆",
+   "county": "香格里拉市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "迪庆藏族自治州",
+   "county": "香格里拉市"
+  },
+  "code": "533401"
+ },
+ {
+  "id": "p584",
+  "name": "文山三七汽锅鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "文山市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "文山市"
+  },
+  "code": "532601"
+ },
+ {
+  "id": "p585",
+  "name": "红河哈尼蘸水鸡",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "红河县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "红河县"
+  },
+  "code": "532529"
+ },
+ {
+  "id": "p588",
+  "name": "楚雄野生菌",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "楚雄市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "楚雄市"
+  },
+  "code": "532301"
+ },
+ {
+  "id": "p592",
+  "name": "云南宣威火腿",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "宣威市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "宣威市"
+  },
+  "code": "530381"
+ },
+ {
+  "id": "p615",
+  "name": "岐山擀面皮",
+  "before": {
+   "province": "陕西",
+   "city": "宝鸡",
+   "county": "岐山县"
+  },
+  "after": {
+   "province": "陕西省",
+   "city": "宝鸡市",
+   "county": "岐山县"
+  },
+  "code": "610323"
+ },
+ {
+  "id": "p642",
+  "name": "敦煌驴肉黄面",
+  "before": {
+   "province": "甘肃",
+   "city": "酒泉",
+   "county": "敦煌市"
+  },
+  "after": {
+   "province": "甘肃省",
+   "city": "酒泉市",
+   "county": "敦煌市"
+  },
+  "code": "620982"
+ },
+ {
+  "id": "p651",
+  "name": "临夏手抓",
+  "before": {
+   "province": "甘肃",
+   "city": "临夏",
+   "county": "临夏市"
+  },
+  "after": {
+   "province": "甘肃省",
+   "city": "临夏回族自治州",
+   "county": "临夏市"
+  },
+  "code": "622901"
+ },
+ {
+  "id": "c0542",
+  "name": "江川盐水鱼",
+  "before": {
+   "province": "云南",
+   "city": "玉溪",
+   "county": "江川区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "玉溪市",
+   "county": "江川区"
+  },
+  "code": "530403"
+ },
+ {
+  "id": "c0543",
+  "name": "澄江铜锅鱼",
+  "before": {
+   "province": "云南",
+   "city": "玉溪",
+   "county": "澄江市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "玉溪市",
+   "county": "澄江市"
+  },
+  "code": "530481"
+ },
+ {
+  "id": "c0546",
+  "name": "通海豆末糖",
+  "before": {
+   "province": "云南",
+   "city": "玉溪",
+   "county": "通海县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "玉溪市",
+   "county": "通海县"
+  },
+  "code": "530423"
+ },
+ {
+  "id": "c0547",
+  "name": "华宁柑桔炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "玉溪",
+   "county": "华宁县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "玉溪市",
+   "county": "华宁县"
+  },
+  "code": "530424"
+ },
+ {
+  "id": "c0548",
+  "name": "彝良牛街桐子叶粑粑",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "彝良县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "彝良县"
+  },
+  "code": "530628"
+ },
+ {
+  "id": "c0549",
+  "name": "镇雄三角汤圆",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "镇雄县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "镇雄县"
+  },
+  "code": "530627"
+ },
+ {
+  "id": "c0550",
+  "name": "易门野生菌",
+  "before": {
+   "province": "云南",
+   "city": "玉溪",
+   "county": "易门县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "玉溪市",
+   "county": "易门县"
+  },
+  "code": "530425"
+ },
+ {
+  "id": "c0554",
+  "name": "罗平蜂蜜炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "罗平县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "罗平县"
+  },
+  "code": "530324"
+ },
+ {
+  "id": "c0555",
+  "name": "麒麟炖鱼",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "麒麟区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "麒麟区"
+  },
+  "code": "530302"
+ },
+ {
+  "id": "c0556",
+  "name": "师宗炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "师宗县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "师宗县"
+  },
+  "code": "530323"
+ },
+ {
+  "id": "c0557",
+  "name": "马龙野生菌",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "马龙区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "马龙区"
+  },
+  "code": "530304"
+ },
+ {
+  "id": "c0558",
+  "name": "龙陵紫皮石斛炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "龙陵县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "龙陵县"
+  },
+  "code": "530523"
+ },
+ {
+  "id": "c0559",
+  "name": "昌宁核桃",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "昌宁县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "昌宁县"
+  },
+  "code": "530524"
+ },
+ {
+  "id": "c0560",
+  "name": "威信炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "威信县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "威信县"
+  },
+  "code": "530629"
+ },
+ {
+  "id": "c0561",
+  "name": "大关筇竹笋炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "大关县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "大关县"
+  },
+  "code": "530624"
+ },
+ {
+  "id": "c0562",
+  "name": "绥江半边红李子炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "绥江县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "绥江县"
+  },
+  "code": "530626"
+ },
+ {
+  "id": "c0565",
+  "name": "华坪芒果炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "丽江",
+   "county": "华坪县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "丽江市",
+   "county": "华坪县"
+  },
+  "code": "530723"
+ },
+ {
+  "id": "c0568",
+  "name": "凤庆红茶炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "临沧",
+   "county": "凤庆县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "临沧市",
+   "county": "凤庆县"
+  },
+  "code": "530921"
+ },
+ {
+  "id": "c0570",
+  "name": "永德芒果炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "临沧",
+   "county": "永德县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "临沧市",
+   "county": "永德县"
+  },
+  "code": "530923"
+ },
+ {
+  "id": "c0571",
+  "name": "镇康酸鱼",
+  "before": {
+   "province": "云南",
+   "city": "临沧",
+   "county": "镇康县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "临沧市",
+   "county": "镇康县"
+  },
+  "code": "530924"
+ },
+ {
+  "id": "c0576",
+  "name": "凤庆腊肉",
+  "before": {
+   "province": "云南",
+   "city": "临沧",
+   "county": "凤庆县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "临沧市",
+   "county": "凤庆县"
+  },
+  "code": "530921"
+ },
+ {
+  "id": "c0577",
+  "name": "南华松茸炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "南华县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "南华县"
+  },
+  "code": "532324"
+ },
+ {
+  "id": "c0578",
+  "name": "大姚核桃",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "大姚县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "大姚县"
+  },
+  "code": "532326"
+ },
+ {
+  "id": "c0579",
+  "name": "元谋酸角炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "元谋县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "元谋县"
+  },
+  "code": "532328"
+ },
+ {
+  "id": "c0974",
+  "name": "崖州酸粉",
+  "before": {
+   "province": "海南",
+   "city": "三亚",
+   "county": "崖州区"
+  },
+  "after": {
+   "province": "海南省",
+   "city": "三亚市",
+   "county": "崖州区"
+  },
+  "code": "460205"
+ },
+ {
+  "id": "y002",
+  "name": "宜良烤鸭",
+  "before": {
+   "province": "云南",
+   "city": "昆明",
+   "county": "宜良县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昆明市",
+   "county": "宜良县"
+  },
+  "code": "530125"
+ },
+ {
+  "id": "y009",
+  "name": "官渡粑粑",
+  "before": {
+   "province": "云南",
+   "city": "昆明",
+   "county": "官渡区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昆明市",
+   "county": "官渡区"
+  },
+  "code": "530111"
+ },
+ {
+  "id": "y014",
+  "name": "宣威小炒肉",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "宣威市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "宣威市"
+  },
+  "code": "530381"
+ },
+ {
+  "id": "y015",
+  "name": "沾益辣子鸡",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "沾益区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "沾益区"
+  },
+  "code": "530303"
+ },
+ {
+  "id": "y016",
+  "name": "陆良板鸭",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "陆良县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "陆良县"
+  },
+  "code": "530322"
+ },
+ {
+  "id": "y020",
+  "name": "罗平烟熏肉",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "罗平县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "罗平县"
+  },
+  "code": "530324"
+ },
+ {
+  "id": "y022",
+  "name": "富源酸菜猪脚",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "富源县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "富源县"
+  },
+  "code": "530325"
+ },
+ {
+  "id": "y024",
+  "name": "会泽羊八碗",
+  "before": {
+   "province": "云南",
+   "city": "曲靖",
+   "county": "会泽县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "曲靖市",
+   "county": "会泽县"
+  },
+  "code": "530326"
+ },
+ {
+  "id": "y028",
+  "name": "通海炊锅",
+  "before": {
+   "province": "云南",
+   "city": "玉溪",
+   "county": "通海县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "玉溪市",
+   "county": "通海县"
+  },
+  "code": "530423"
+ },
+ {
+  "id": "y034",
+  "name": "腾冲大救驾",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "腾冲市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "腾冲市"
+  },
+  "code": "530581"
+ },
+ {
+  "id": "y035",
+  "name": "腾冲土锅子",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "腾冲市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "腾冲市"
+  },
+  "code": "530581"
+ },
+ {
+  "id": "y036",
+  "name": "龙陵黄山羊",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "龙陵县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "龙陵县"
+  },
+  "code": "530523"
+ },
+ {
+  "id": "y037",
+  "name": "施甸水豆豉",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "施甸县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "施甸县"
+  },
+  "code": "530521"
+ },
+ {
+  "id": "y038",
+  "name": "昌宁红茶炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "昌宁县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "昌宁县"
+  },
+  "code": "530524"
+ },
+ {
+  "id": "y040",
+  "name": "施甸骨头鲊",
+  "before": {
+   "province": "云南",
+   "city": "保山",
+   "county": "施甸县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "保山市",
+   "county": "施甸县"
+  },
+  "code": "530521"
+ },
+ {
+  "id": "y041",
+  "name": "镇雄酸汤猪脚",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "镇雄县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "镇雄县"
+  },
+  "code": "530627"
+ },
+ {
+  "id": "y042",
+  "name": "彝良天麻炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "彝良县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "彝良县"
+  },
+  "code": "530628"
+ },
+ {
+  "id": "y043",
+  "name": "巧家红糖",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "巧家县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "巧家县"
+  },
+  "code": "530622"
+ },
+ {
+  "id": "y044",
+  "name": "鲁甸花椒鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "鲁甸县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "鲁甸县"
+  },
+  "code": "530621"
+ },
+ {
+  "id": "y045",
+  "name": "永善枇杷炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "永善县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "永善县"
+  },
+  "code": "530625"
+ },
+ {
+  "id": "y046",
+  "name": "水富燃面",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "水富市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "水富市"
+  },
+  "code": "530681"
+ },
+ {
+  "id": "y050",
+  "name": "永胜油茶",
+  "before": {
+   "province": "云南",
+   "city": "丽江",
+   "county": "永胜县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "丽江市",
+   "county": "永胜县"
+  },
+  "code": "530722"
+ },
+ {
+  "id": "y057",
+  "name": "思茅小炒肉",
+  "before": {
+   "province": "云南",
+   "city": "普洱",
+   "county": "思茅区"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "普洱市",
+   "county": "思茅区"
+  },
+  "code": "530802"
+ },
+ {
+  "id": "y077",
+  "name": "姚安臭豆腐砂锅米线",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "姚安县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "姚安县"
+  },
+  "code": "532325"
+ },
+ {
+  "id": "y078",
+  "name": "楚雄全羊汤锅",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "楚雄市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "楚雄市"
+  },
+  "code": "532301"
+ },
+ {
+  "id": "y079",
+  "name": "楚雄野生菌火锅",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "楚雄市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "楚雄市"
+  },
+  "code": "532301"
+ },
+ {
+  "id": "y080",
+  "name": "南华沙桥臭豆腐",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "南华县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "南华县"
+  },
+  "code": "532324"
+ },
+ {
+  "id": "y081",
+  "name": "南华沙桥千张肉",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "南华县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "南华县"
+  },
+  "code": "532324"
+ },
+ {
+  "id": "y082",
+  "name": "南华沙桥酸菜鱼",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "南华县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "南华县"
+  },
+  "code": "532324"
+ },
+ {
+  "id": "y083",
+  "name": "元谋凉鸡",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "元谋县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "元谋县"
+  },
+  "code": "532328"
+ },
+ {
+  "id": "y084",
+  "name": "元谋烤乳猪",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "元谋县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "元谋县"
+  },
+  "code": "532328"
+ },
+ {
+  "id": "y085",
+  "name": "武定壮鸡",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "武定县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "武定县"
+  },
+  "code": "532329"
+ },
+ {
+  "id": "y086",
+  "name": "姚安套肠",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "姚安县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "姚安县"
+  },
+  "code": "532325"
+ },
+ {
+  "id": "y087",
+  "name": "牟定驴肉",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "牟定县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "牟定县"
+  },
+  "code": "532323"
+ },
+ {
+  "id": "y088",
+  "name": "禄丰甜白酒",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "禄丰市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "禄丰市"
+  },
+  "code": "532302"
+ },
+ {
+  "id": "y089",
+  "name": "大姚石羊小土饼",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "大姚县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "大姚县"
+  },
+  "code": "532326"
+ },
+ {
+  "id": "y090",
+  "name": "蒙自过桥米线",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "蒙自市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "蒙自市"
+  },
+  "code": "532503"
+ },
+ {
+  "id": "y091",
+  "name": "建水烧豆腐",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "建水县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "建水县"
+  },
+  "code": "532524"
+ },
+ {
+  "id": "y092",
+  "name": "石屏豆腐",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "石屏县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "石屏县"
+  },
+  "code": "532525"
+ },
+ {
+  "id": "y093",
+  "name": "个旧烤鸡脚",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "个旧市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "个旧市"
+  },
+  "code": "532501"
+ },
+ {
+  "id": "y094",
+  "name": "弥勒卤鸡",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "弥勒市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "弥勒市"
+  },
+  "code": "532504"
+ },
+ {
+  "id": "y095",
+  "name": "泸西荞麦",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "泸西县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "泸西县"
+  },
+  "code": "532527"
+ },
+ {
+  "id": "y096",
+  "name": "元阳梯田红米",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "元阳县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "元阳县"
+  },
+  "code": "532528"
+ },
+ {
+  "id": "y099",
+  "name": "石屏八大碗",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "石屏县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "石屏县"
+  },
+  "code": "532525"
+ },
+ {
+  "id": "y100",
+  "name": "弥勒老腊肉熬红豆",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "弥勒市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "弥勒市"
+  },
+  "code": "532504"
+ },
+ {
+  "id": "y101",
+  "name": "文山三七炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "文山市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "文山市"
+  },
+  "code": "532601"
+ },
+ {
+  "id": "y102",
+  "name": "砚山三七汽锅鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "砚山县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "砚山县"
+  },
+  "code": "532622"
+ },
+ {
+  "id": "y103",
+  "name": "丘北辣椒鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "丘北县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "丘北县"
+  },
+  "code": "532626"
+ },
+ {
+  "id": "y104",
+  "name": "广南岜夯鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "广南县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "广南县"
+  },
+  "code": "532627"
+ },
+ {
+  "id": "y105",
+  "name": "马关草果鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "马关县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "马关县"
+  },
+  "code": "532625"
+ },
+ {
+  "id": "y106",
+  "name": "富宁八角鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "富宁县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "富宁县"
+  },
+  "code": "532628"
+ },
+ {
+  "id": "y107",
+  "name": "文山酸牛肉",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "文山市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "文山市"
+  },
+  "code": "532601"
+ },
+ {
+  "id": "y108",
+  "name": "文山油炸肉",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "文山市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "文山市"
+  },
+  "code": "532601"
+ },
+ {
+  "id": "y109",
+  "name": "丘北普者黑鱼",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "丘北县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "丘北县"
+  },
+  "code": "532626"
+ },
+ {
+  "id": "y110",
+  "name": "勐海烤鸡",
+  "before": {
+   "province": "云南",
+   "city": "西双版纳",
+   "county": "勐海县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "西双版纳傣族自治州",
+   "county": "勐海县"
+  },
+  "code": "532822"
+ },
+ {
+  "id": "y116",
+  "name": "景洪舂鸡脚",
+  "before": {
+   "province": "云南",
+   "city": "西双版纳",
+   "county": "景洪市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "西双版纳傣族自治州",
+   "county": "景洪市"
+  },
+  "code": "532801"
+ },
+ {
+  "id": "y119",
+  "name": "永平黄焖鸡",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "永平县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "永平县"
+  },
+  "code": "532928"
+ },
+ {
+  "id": "y121",
+  "name": "剑川土八碗",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "剑川县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "剑川县"
+  },
+  "code": "532931"
+ },
+ {
+  "id": "y122",
+  "name": "云龙诺邓火腿",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "云龙县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "云龙县"
+  },
+  "code": "532929"
+ },
+ {
+  "id": "y123",
+  "name": "大理酸辣鱼",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "大理市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "大理市"
+  },
+  "code": "532901"
+ },
+ {
+  "id": "y124",
+  "name": "宾川海稍鱼",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "宾川县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "宾川县"
+  },
+  "code": "532924"
+ },
+ {
+  "id": "y127",
+  "name": "大理乳扇",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "大理市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "大理市"
+  },
+  "code": "532901"
+ },
+ {
+  "id": "y128",
+  "name": "祥云驴肉凉拼",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "祥云县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "祥云县"
+  },
+  "code": "532923"
+ },
+ {
+  "id": "y144",
+  "name": "双柏炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "双柏县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "双柏县"
+  },
+  "code": "532322"
+ },
+ {
+  "id": "y145",
+  "name": "牟定腐乳",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "牟定县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "牟定县"
+  },
+  "code": "532323"
+ },
+ {
+  "id": "y146",
+  "name": "禄丰香醋",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "禄丰市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "禄丰市"
+  },
+  "code": "532302"
+ },
+ {
+  "id": "y147",
+  "name": "永仁板栗",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "永仁县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "永仁县"
+  },
+  "code": "532327"
+ },
+ {
+  "id": "y148",
+  "name": "盐津石门三粑",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "盐津县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "盐津县"
+  },
+  "code": "530623"
+ },
+ {
+  "id": "y149",
+  "name": "红河炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "红河",
+   "county": "红河县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "红河哈尼族彝族自治州",
+   "county": "红河县"
+  },
+  "code": "532529"
+ },
+ {
+  "id": "y150",
+  "name": "西畴杨梅炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "西畴县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "西畴县"
+  },
+  "code": "532623"
+ },
+ {
+  "id": "y151",
+  "name": "麻栗坡炖鸡",
+  "before": {
+   "province": "云南",
+   "city": "文山",
+   "county": "麻栗坡县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "文山壮族苗族自治州",
+   "county": "麻栗坡县"
+  },
+  "code": "532624"
+ },
+ {
+  "id": "y152",
+  "name": "勐腊竹筒饭",
+  "before": {
+   "province": "云南",
+   "city": "西双版纳",
+   "county": "勐腊县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "西双版纳傣族自治州",
+   "county": "勐腊县"
+  },
+  "code": "532823"
+ },
+ {
+  "id": "y153",
+  "name": "瑞丽泡鲁达",
+  "before": {
+   "province": "云南",
+   "city": "德宏",
+   "county": "瑞丽市"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "德宏傣族景颇族自治州",
+   "county": "瑞丽市"
+  },
+  "code": "533102"
+ },
+ {
+  "id": "y155",
+  "name": "洱源冻鱼",
+  "before": {
+   "province": "云南",
+   "city": "大理",
+   "county": "洱源县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "大理白族自治州",
+   "county": "洱源县"
+  },
+  "code": "532930"
+ },
+ {
+  "id": "y163",
+  "name": "通海炊锅菜",
+  "before": {
+   "province": "云南",
+   "city": "玉溪",
+   "county": "通海县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "玉溪市",
+   "county": "通海县"
+  },
+  "code": "530423"
+ },
+ {
+  "id": "y164",
+  "name": "威信扎西烙锅",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "威信县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "威信县"
+  },
+  "code": "530629"
+ },
+ {
+  "id": "y170",
+  "name": "双柏春日宴",
+  "before": {
+   "province": "云南",
+   "city": "楚雄",
+   "county": "双柏县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "楚雄彝族自治州",
+   "county": "双柏县"
+  },
+  "code": "532322"
+ },
+ {
+  "id": "y196",
+  "name": "永善荞粑粑",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "永善县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "永善县"
+  },
+  "code": "530625"
+ },
+ {
+  "id": "y206",
+  "name": "大关月饼",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "大关县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "大关县"
+  },
+  "code": "530624"
+ },
+ {
+  "id": "y226",
+  "name": "鲁甸麦芽糖",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "鲁甸县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "鲁甸县"
+  },
+  "code": "530621"
+ },
+ {
+  "id": "y262",
+  "name": "盐津水粉",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "盐津县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "盐津县"
+  },
+  "code": "530623"
+ },
+ {
+  "id": "y270",
+  "name": "盐津豆花",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "盐津县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "盐津县"
+  },
+  "code": "530623"
+ },
+ {
+  "id": "y278",
+  "name": "威信酸鱼",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "威信县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "威信县"
+  },
+  "code": "530629"
+ },
+ {
+  "id": "y294",
+  "name": "彝良天麻汽锅鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "彝良县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "彝良县"
+  },
+  "code": "530628"
+ },
+ {
+  "id": "y313",
+  "name": "巧家炒攀枝花",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "巧家县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "巧家县"
+  },
+  "code": "530622"
+ },
+ {
+  "id": "y316",
+  "name": "大关花粑粑",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "大关县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "大关县"
+  },
+  "code": "530624"
+ },
+ {
+  "id": "y327",
+  "name": "鲁甸牛干巴",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "鲁甸县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "鲁甸县"
+  },
+  "code": "530621"
+ },
+ {
+  "id": "y329",
+  "name": "鲁甸丝窝糖",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "鲁甸县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "鲁甸县"
+  },
+  "code": "530621"
+ },
+ {
+  "id": "y331",
+  "name": "镇雄烧饵块",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "镇雄县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "镇雄县"
+  },
+  "code": "530627"
+ },
+ {
+  "id": "y333",
+  "name": "镇雄臭豆腐",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "镇雄县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "镇雄县"
+  },
+  "code": "530627"
+ },
+ {
+  "id": "y335",
+  "name": "巧家小碗红糖",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "巧家县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "巧家县"
+  },
+  "code": "530622"
+ },
+ {
+  "id": "y337",
+  "name": "盐津乌骨鸡",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "盐津县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "盐津县"
+  },
+  "code": "530623"
+ },
+ {
+  "id": "y339",
+  "name": "鲁甸青花椒",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "鲁甸县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "鲁甸县"
+  },
+  "code": "530621"
+ },
+ {
+  "id": "y341",
+  "name": "大关筇竹笋",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "大关县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "大关县"
+  },
+  "code": "530624"
+ },
+ {
+  "id": "y352",
+  "name": "绥江半边红李子",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "绥江县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "绥江县"
+  },
+  "code": "530626"
+ },
+ {
+  "id": "y368",
+  "name": "永善枇杷",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "永善县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "永善县"
+  },
+  "code": "530625"
+ },
+ {
+  "id": "y400",
+  "name": "永善桧溪土火锅",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "永善县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "永善县"
+  },
+  "code": "530625"
+ },
+ {
+  "id": "y416",
+  "name": "大关土豆饺",
+  "before": {
+   "province": "云南",
+   "city": "昭通",
+   "county": "大关县"
+  },
+  "after": {
+   "province": "云南省",
+   "city": "昭通市",
+   "county": "大关县"
+  },
+  "code": "530624"
+ }
+]
