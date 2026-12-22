@@ -1,5 +1,5 @@
-/* 中华美食千百道 v46.0 Service Worker */
-const CACHE_NAME = 'cr-v46';
+/* 中华美食千百道 v47.0 Service Worker */
+const CACHE_NAME = 'cr-v47';
 const SHELL = ['./', './index.html', './chinese_recipes_500.html', './manifest.json', './assets/icon.svg'];
 
 self.addEventListener('install', e => {
@@ -30,7 +30,7 @@ self.addEventListener('fetch', e => {
           caches.open(CACHE_NAME).then(c => c.put(req, copy));
         }
         return res;
-      }).catch(() => caches.match(req).then(r => r || caches.match('./recipes_data.json')))
+      }).catch(() => caches.match(req).then(r => r || caches.match(req, { ignoreSearch: true })).then(r => r || caches.match('./recipes_data.json')))
     );
     return;
   }

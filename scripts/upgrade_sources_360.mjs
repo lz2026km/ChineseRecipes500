@@ -164,7 +164,7 @@ await Promise.all(Array.from({ length: WORKERS }, async () => {
     d.source = verified[0].title;
     d.sourceStatus = '检索命中·已验证可访问';
     if (!d.reviewStatus || d.reviewStatus === '待复核') d.reviewStatus = '来源已检索·待人工复核';
-    d.sourceMeta = { ...(d.sourceMeta || {}), sourceUpgradedAt: '2026-12-21', verifiedPages: verified.length, sourceMethod: '360搜索逐条验证' };
+    d.sourceMeta = { ...(d.sourceMeta || {}), sourceUpgradedAt: new Date().toISOString().slice(0, 10), verifiedPages: verified.length, sourceMethod: '360搜索逐条验证' };
     ok++;
   }
 }));

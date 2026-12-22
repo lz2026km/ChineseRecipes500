@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>中华美食千百道 v46.0 · 2282 道中华传统菜谱</title>
+  <title>中华美食千百道 v47.0 · 2282 道中华传统菜谱</title>
   <meta name="description" content="中华美食千百道：收录 2282 道从先秦到近代的传统中华菜谱，含食材、步骤、火候、典故、营养与过敏原信息，可按朝代、食材、菜系、省份、功效筛选。">
   <meta name="theme-color" content="#C8553D">
-  <meta property="og:title" content="中华美食千百道 v46.0 · 2282 道中华传统菜谱">
+  <meta property="og:title" content="中华美食千百道 v47.0 · 2282 道中华传统菜谱">
   <meta property="og:description" content="收录 2282 道中华传统菜谱，可按朝代、省份、城市、食材、菜系、功效与节气筛选，含真实配图、结构化步骤、营养与来源核验。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lz2026km.github.io/ChineseRecipes500/">
@@ -571,7 +571,10 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     .ver-item.cur h4::after{content:'当前';font-size:.62rem;background:var(--c1);color:#fff;border-radius:999px;padding:1px 8px}
     /* ── v45：数据概览 ── */
     .stat-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
-    .stat-kpi{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:8px 6px;text-align:center}
+    .stat-kpi{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:8px 6px;text-align:center;font:inherit;color:inherit}
+    button.stat-kpi{cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s}
+    button.stat-kpi:hover{border-color:var(--c1);box-shadow:0 4px 12px var(--sh);transform:translateY(-1px)}
+    button.stat-kpi:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
     .stat-kpi b{display:block;font-size:1.05rem;color:var(--c1);font-variant-numeric:tabular-nums}
     .stat-kpi span{font-size:.65rem;color:var(--mt)}
     .stat-sec-t{font-size:.78rem;font-weight:700;margin:12px 0 6px;color:var(--tx)}
@@ -974,7 +977,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   <span class="dly-rhs" id="dlyRhs"></span>
 </div>
 <header class="hdr">
-  <div class="hdr-tl" id="hdrTl" title="回首页">🍜 中华<span>美食</span>千百道 <span style="font-size:.7rem;color:var(--mt)">v46.0</span> <span style="font-size:.65rem;color:#999">所有者:LZ</span></div>
+  <div class="hdr-tl" id="hdrTl" title="回首页">🍜 中华<span>美食</span>千百道 <span style="font-size:.7rem;color:var(--mt)">v47.0</span> <span style="font-size:.65rem;color:#999">所有者:LZ</span></div>
   <div class="srch-wrap">
     <div class="srch-tabs">
       <button class="srch-tab on" data-tab="name">菜名</button>
@@ -1284,7 +1287,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   <div class="row"><span>高对比度</span><input type="checkbox" id="setHC" aria-label="高对比度"></div>
   <div class="row"><span>减少动效</span><input type="checkbox" id="setMotion" aria-label="减少动效"></div>
   <div class="row"><span>主题</span><button class="v9-btn" id="setTheme">切换明暗</button></div>
-  <div class="row"><span>当前版本</span><b id="verNow" style="color:var(--c1)">v46.0.0</b></div>
+  <div class="row"><span>当前版本</span><b id="verNow" style="color:var(--c1)">v47.0.0</b></div>
   <div class="row"><button class="v9-btn" id="verBtn">📜 版本更新日志</button></div>
   <div class="row" style="gap:8px;flex-wrap:wrap"><button class="v9-btn" id="dataExport">💾 备份我的数据</button><label class="v9-btn" style="cursor:pointer;margin:0">📥 恢复备份<input type="file" id="dataImport" accept="application/json,.json" style="display:none"></label></div>
   <div class="row"><span style="font-size:.72rem;color:var(--mt)">备份含收藏、笔记、评分、浏览历史与购物清单</span></div>
@@ -1352,6 +1355,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   let selExcludeAllergens = [];
   let selNutrition = [];
   let onlyVerified = false;
+  let onlyQuotes = false;   // v47：只看已核引文
   let onlyNoted = false;   // v35：只看有笔记
   let onlyRated = false;   // v35：只看有评分
 
@@ -2686,10 +2690,14 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     const verBody=document.getElementById('fltVerBody');
     if(verBody){
       const n=DATA.filter(d=>(d.sources||[]).some(s=>s.status==='可访问')||/^已核验/.test(d.reviewStatus||'')).length;
-      verBody.innerHTML=`<label><input type="checkbox" id="verOnly"><span>✅ 仅看来源可访问</span><span class="lnum">${n}</span></label>`;
+      const nq=DATA.filter(d=>d.sourceTextStatus==='文献摘录·已核').length;
+      verBody.innerHTML=`<label><input type="checkbox" id="verOnly"><span>✅ 仅看来源可访问</span><span class="lnum">${n}</span></label><label><input type="checkbox" id="quoteOnly"><span>📜 仅看已核引文</span><span class="lnum">${nq}</span></label>`;
       const inp=document.getElementById('verOnly');
       inp.checked=onlyVerified;
-      inp.onchange=(e)=>{ onlyVerified=e.target.checked; document.getElementById('verCount').textContent=onlyVerified?1:0; apply(); };
+      inp.onchange=(e)=>{ onlyVerified=e.target.checked; updateFilterCount('ver'); apply(); };
+      const qi=document.getElementById('quoteOnly');
+      qi.checked=onlyQuotes;
+      qi.onchange=(e)=>{ onlyQuotes=e.target.checked; updateFilterCount('ver'); apply(); };
     }
     // v35：我的记录（笔记 / 评分）
     const myBody=document.getElementById('fltMyBody');
@@ -2821,7 +2829,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     if(type==='prov') document.getElementById('provCount').textContent = selProvinces.length;
     if(type==='alg') document.getElementById('algCount').textContent = selExcludeAllergens.length;
     if(type==='nut') document.getElementById('nutCount').textContent = selNutrition.length;
-    if(type==='ver') document.getElementById('verCount').textContent = onlyVerified?1:0;
+    if(type==='ver') document.getElementById('verCount').textContent = (onlyVerified?1:0)+(onlyQuotes?1:0);
     if(type==='my') document.getElementById('myCount').textContent = (onlyNoted?1:0)+(onlyRated?1:0);
   }
 
@@ -2872,6 +2880,9 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     if(onlyVerified){
       html += `<span class="tag" style="background:#2E7D32;color:#fff" data-type="ver">✅ 来源可访问 <span class="tag-x">×</span></span>`;
     }
+    if(onlyQuotes){
+      html += `<span class="tag" style="background:#5E35B1;color:#fff" data-type="quote">📜 已核引文 <span class="tag-x">×</span></span>`;
+    }
     if(onlyNoted){
       html += `<span class="tag" style="background:#6D4C41;color:#fff" data-type="noted">📝 有笔记 <span class="tag-x">×</span></span>`;
     }
@@ -2908,6 +2919,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
         else if(type==='alg'){ selExcludeAllergens=selExcludeAllergens.filter(a2=>a2!==val); buildAdvFilters(); updateFilterCount('alg'); }
         else if(type==='nut'){ selNutrition=selNutrition.filter(n2=>n2!==val); buildAdvFilters(); updateFilterCount('nut'); }
         else if(type==='ver'){ onlyVerified=false; buildAdvFilters(); updateFilterCount('ver'); }
+        else if(type==='quote'){ onlyQuotes=false; buildAdvFilters(); updateFilterCount('ver'); }
         else if(type==='noted'){ onlyNoted=false; buildAdvFilters(); updateFilterCount('my'); }
         else if(type==='rated'){ onlyRated=false; buildAdvFilters(); updateFilterCount('my'); }
         else if(type==='q'){ curQ=''; document.getElementById('srch').value=''; document.getElementById('clearSrch').classList.remove('on'); document.querySelectorAll('#fltSrcBody input').forEach(i=>i.checked=false); updateFilterCount('src'); }
@@ -2919,7 +2931,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   }
 
   function clearAll(){
-    selEras=['全部']; selTypes=[]; selCats=[]; selCuisines=[]; selProvinces=[]; selCities=[]; selCounties=[]; selTowns=[]; curQ=''; curSolarTerm=''; curFestival=''; selEffects=[]; selDiff=null; onlyFeatured=false; selExcludeAllergens=[]; selNutrition=[]; onlyVerified=false; onlyNoted=false; onlyRated=false;
+    selEras=['全部']; selTypes=[]; selCats=[]; selCuisines=[]; selProvinces=[]; selCities=[]; selCounties=[]; selTowns=[]; curQ=''; curSolarTerm=''; curFestival=''; selEffects=[]; selDiff=null; onlyFeatured=false; selExcludeAllergens=[]; selNutrition=[]; onlyVerified=false; onlyQuotes=false; onlyNoted=false; onlyRated=false;
     document.getElementById('featuredBtn')?.classList.remove('on');
     renderV13Cities();
     document.querySelectorAll('#fltProvBody input').forEach(i=>i.checked=false);
@@ -2947,7 +2959,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     if(!DATA.length) return;
     try{
       const p = new URLSearchParams(location.search);
-      ['q','tab','sort','layout','era','type','cat','cuisine','prov','effect','alg','nut','diff','ver','feat','noted','rated','st','fst'].forEach(k=>p.delete(k));
+      ['q','tab','sort','layout','era','type','cat','cuisine','prov','effect','alg','nut','diff','ver','quote','feat','noted','rated','st','fst'].forEach(k=>p.delete(k));
       if(curQ) p.set('q', curQ);
       if(curSearchTab!=='name') p.set('tab', curSearchTab);
       if(curSort!=='def') p.set('sort', curSort);
@@ -2959,6 +2971,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
       setArr('alg', selExcludeAllergens); setArr('nut', selNutrition);
       if(selDiff!==null) p.set('diff', String(selDiff));
       if(onlyVerified) p.set('ver','1');
+      if(onlyQuotes) p.set('quote','1');
       if(onlyFeatured) p.set('feat','1');
       if(onlyNoted) p.set('noted','1');
       if(onlyRated) p.set('rated','1');
@@ -2994,6 +3007,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     const nu = valid(arr('nut'), new Set(ADV_NUTRITION)); if(nu.length) selNutrition = nu;
     const df = parseInt(p.get('diff'), 10); if([1,2,3].includes(df)) selDiff = df;
     onlyVerified = p.get('ver') === '1';
+    onlyQuotes = p.get('quote') === '1';
     onlyFeatured = p.get('feat') === '1';
     onlyNoted = p.get('noted') === '1';
     onlyRated = p.get('rated') === '1';
@@ -3089,13 +3103,14 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
       const okAlg = !selExcludeAllergens.some(a=>(d.allergens||[]).includes(a));
       const okNut = !selNutrition.length || selNutrition.some(n=>(d.nutritionTags||[]).includes(n));
       const okVer = !onlyVerified || (d.sources||[]).some(s=>s.status==='可访问') || /^已核验/.test(d.reviewStatus||'');
+      const okQuote = !onlyQuotes || d.sourceTextStatus === '文献摘录·已核';
       // v35：我的记录筛选
       const okMy = (!onlyNoted || String(COOK_NOTES[d.id]||'').trim()) && (!onlyRated || (RATINGS&&RATINGS[d.id]));
       const okFeatured = !onlyFeatured || !!d.featured;
-      return okQ && okE && okT && okC && okCu && okProv && okCity && okCounty && okTown && okSt && okFst && okEf && okDiff && okFeatured && okAlg && okNut && okVer && okMy;
+      return okQ && okE && okT && okC && okCu && okProv && okCity && okCounty && okTown && okSt && okFst && okEf && okDiff && okFeatured && okAlg && okNut && okVer && okQuote && okMy;
     });
     // Show era cover when no filters active (clean state)
-    showCover = !curQ && selEras[0]==='全部' && !selTypes.length && !selCats.length && !selCuisines.length && !selProvinces.length && !selCities.length && !selCounties.length && !selTowns.length && !curSolarTerm && !curFestival && !selEffects.length && selDiff===null && !onlyFeatured && !selExcludeAllergens.length && !selNutrition.length && !onlyVerified && !onlyNoted && !onlyRated;
+    showCover = !curQ && selEras[0]==='全部' && !selTypes.length && !selCats.length && !selCuisines.length && !selProvinces.length && !selCities.length && !selCounties.length && !selTowns.length && !curSolarTerm && !curFestival && !selEffects.length && selDiff===null && !onlyFeatured && !selExcludeAllergens.length && !selNutrition.length && !onlyVerified && !onlyQuotes && !onlyNoted && !onlyRated;
     renderTags();
     render();
     syncUrlState();
@@ -3690,6 +3705,11 @@ ${ratingHtml}
       const anyPanel=['shopPanel','setPanel','libPanel','verPanel','statsPanel'].some(id=>document.getElementById(id).classList.contains('on'));
       if(anyPanel){ closeV9Panels(); return; }
     }
+    // v47：烹饪模式 ←/→ 切换步骤
+    if(document.getElementById('cookView').classList.contains('on')){
+      if(e.key==='ArrowLeft'){ e.preventDefault(); cookGo(-1); return; }
+      if(e.key==='ArrowRight'){ e.preventDefault(); cookGo(1); return; }
+    }
     if(!mb.classList.contains('on')) return;
     if(e.key==='Escape') closeM();
     if(e.key==='ArrowLeft'){if(mIdx>0) openM(filtered[mIdx-1].id);}
@@ -4189,12 +4209,29 @@ ${ratingHtml}
     if(btn) btn.textContent=cookTimerHandle?'⏸️ 暂停':'⏱️ 计时';
   }
   function cookTimerStop(){ if(cookTimerHandle){ clearInterval(cookTimerHandle); cookTimerHandle=null; } cookTimerRender(); }
+  // v47：计时结束提示音（三声短促提示，不依赖背景音乐开关）
+  function playTimerBeep(){
+    try{
+      const AC=window.AudioContext||window.webkitAudioContext; if(!AC) return;
+      const ctx=new AC();
+      [0,0.22,0.44].forEach((t,i)=>{
+        const o=ctx.createOscillator(), g=ctx.createGain();
+        o.type='sine'; o.frequency.value=i===2?1046.5:880;
+        g.gain.setValueAtTime(0.0001, ctx.currentTime+t);
+        g.gain.exponentialRampToValueAtTime(0.22, ctx.currentTime+t+0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime+t+0.18);
+        o.connect(g); g.connect(ctx.destination);
+        o.start(ctx.currentTime+t); o.stop(ctx.currentTime+t+0.2);
+      });
+      setTimeout(()=>{ try{ ctx.close(); }catch(e){} }, 1200);
+    }catch(e){}
+  }
   function cookTimerToggle(){
     if(cookTimerHandle){ cookTimerStop(); return; }
     if(!cookTimerSec) cookTimerSec=cookStepSeconds(cookList[cookIdx])||600;
     cookTimerHandle=setInterval(()=>{
       cookTimerSec--; cookTimerRender();
-      if(cookTimerSec<=0){ cookTimerStop(); try{toast('⏰ 计时结束');}catch(e){} }
+      if(cookTimerSec<=0){ cookTimerStop(); try{toast('⏰ 计时结束');}catch(e){} playTimerBeep(); }
     },1000);
     cookTimerRender();
   }
@@ -4253,12 +4290,12 @@ ${ratingHtml}
     const ratedN=Object.keys(RATINGS||{}).length;
     const doneN=SHOP.filter(x=>SHOP_DONE.includes(x)).length;
     el.innerHTML=`<div class="stat-kpis">
-      <div class="stat-kpi"><b>${DATA.length}</b><span>道菜谱</span></div>
-      <div class="stat-kpi"><b>${verified}</b><span>可核验来源</span></div>
+      <button type="button" class="stat-kpi" data-kpi="all" title="点击查看全部菜谱"><b>${DATA.length}</b><span>道菜谱</span></button>
+      <button type="button" class="stat-kpi" data-kpi="ver" title="点击只看可核验来源"><b>${verified}</b><span>可核验来源</span></button>
       <div class="stat-kpi"><b>${realImg}</b><span>真实配图</span></div>
       <div class="stat-kpi"><b>${provs}</b><span>省级行政区</span></div>
-      <div class="stat-kpi"><b>${pickles}</b><span>道咸菜</span></div>
-      <div class="stat-kpi"><b>${quotes}</b><span>已核引文</span></div>
+      <button type="button" class="stat-kpi" data-kpi="pickles" title="点击打开咸菜专题"><b>${pickles}</b><span>道咸菜</span></button>
+      <button type="button" class="stat-kpi" data-kpi="quote" title="点击只看已核引文"><b>${quotes}</b><span>已核引文</span></button>
     </div>
     <div class="stat-sec-t">📚 我的数据</div>
     <div class="stat-mine">❤️ 收藏 ${FAVS.length} · ⭐ 评分 ${ratedN} · 📝 笔记 ${noteN} · 🕘 浏览 ${VIEW_HIST.length} · 🛒 清单 ${SHOP.length}${doneN?`（已买 ${doneN}）`:''}</div>
@@ -4266,7 +4303,22 @@ ${ratingHtml}
     ${bars('📅 朝代分布', countBy(d=>d.era), 0, 'era')}
     ${bars('🏆 菜系 Top 10', countBy(d=>d.cuisine||'地方菜'), 10, 'cuisine')}
     ${bars('📍 省份 Top 10', countBy(d=>d.province&&d.province!=='全国'&&d.province!=='海外'?d.province:''), 10, 'province')}
-    <div class="stat-foot">统计口径与首页一致：「可核验来源」指至少 1 条来源标记为可访问，或核验状态以「已核验」开头；「已核引文」指文献摘录经核验的条目。点击任一分布条可清空其他条件并查看该分类。</div>`;
+    <div class="stat-foot">统计口径与首页一致：「可核验来源」指至少 1 条来源标记为可访问，或核验状态以「已核验」开头；「已核引文」指文献摘录经核验的条目。点击任一分布条或可点击的 KPI 卡片可直接筛选。</div>`;
+    // v47：可点击 KPI（全部 / 可核验来源 / 咸菜专题 / 已核引文）
+    el.querySelectorAll('.stat-kpi[data-kpi]').forEach(btn=>{
+      btn.onclick=()=>{
+        const act=btn.dataset.kpi;
+        closeV9Panels();
+        if(act==='pickles'){ pickleProv=''; setMobTab('home'); setView('pickles'); document.getElementById('main')?.scrollIntoView({behavior:'smooth',block:'start'}); return; }
+        clearAll();
+        if(act==='ver'){ onlyVerified=true; buildAdvFilters(); updateFilterCount('ver'); }
+        else if(act==='quote'){ onlyQuotes=true; buildAdvFilters(); updateFilterCount('ver'); }
+        showCover = act==='all';
+        if(curView!=='main'){ setView('main'); } else { sidebar.style.display=''; }
+        apply();
+        document.getElementById('main')?.scrollIntoView({behavior:'smooth',block:'start'});
+      };
+    });
     // v46：点击分布条直接筛选（先重置其他条件，再套用当前分类）
     el.querySelectorAll('.stat-row[data-stat-type]').forEach(btn=>{
       btn.onclick=()=>{
@@ -4553,8 +4605,16 @@ ${ratingHtml}
   }
 
   // ── v15.1: 版本信息与更新日志 ──
-  const APP_VERSION='46.0.0';
+  const APP_VERSION='47.0.0';
   const VERSION_LOG=[
+    { v:'47.0.0', date:'2026-12-22', items:[
+      '数据来源：为剩余 297 道非咸菜检索 360 候选并逐条 HTTP 验证，新增 77 道菜的可访问来源（89 个页面：豆果美食、简书、今日头条、搜狐、什么值得买、美食天下、腾讯新闻、网易、新浪、央视、途牛、爱奇艺等）；含可访问来源 1713 → 1790',
+      '过敏原修正：16 道误标「无已知常见过敏原」的菜补标芝麻 / 大豆 / 牛奶 / 麸质，并补「过敏体质者慎食」；新增 fix_allergens_v47 脚本与回归测试',
+      '新增筛选：来源核验区新增「📜 仅看已核引文」（259 道），支持筛选标签、URL 深链 ?quote=1 与清除全部',
+      '数据概览升级：KPI 卡片可点击——全部菜谱 / 可核验来源 / 咸菜专题 / 已核引文，点击即筛选或进入咸菜专题',
+      '烹饪模式增强：← / → 键切换上一步 / 下一步；计时结束新增三声提示音（独立于背景音乐）；计时按钮无障碍',
+      '离线优化：Service Worker 离线回退数据时忽略 ?v= 版本参数（ignoreSearch），版本更新后离线仍能读取已缓存数据',
+    ]},
     { v:'46.0.0', date:'2026-12-21', items:[
       '数据来源：修复 360 跳转页 URL 被二次编码导致解析失败的问题，重新解析并逐条 HTTP 验证；新增 36 道菜的可访问来源（41 个页面：豆果美食、简书、搜狐、今日头条、美食天下、网易、新浪等），含可访问来源 1677 → 1713',
       '来源校验加固：验证码 / 人机验证 / 跳转页 / 360 自家搜索页 / 视频 / 图库 / 电商 / 资源文件一律拒绝；脚本不再二次编码已编码的 URL',
@@ -4876,7 +4936,7 @@ ${ratingHtml}
   // ── Init ──
   showSk();
   // v8: 本地与生产均从同目录读取；版本号查询参数用于绕过 CDN/SW 缓存
-  const DATA_URL = './recipes_data.json?v=46';
+  const DATA_URL = './recipes_data.json?v=47';
   fetch(DATA_URL)
     .then(r=>{if(!r.ok) throw new Error('Failed to load'); return r.json();})
     .then(d=>{

@@ -83,7 +83,7 @@ ok(data.filter(d => d.sourceStatus === '官方来源可访问' || d.reviewStatus
 const SEARCH_URL = /(\/search\?|keyword=|search\/\?|\?q=)/i;
 ok(data.filter(d => (d.sources||[]).some(s => SEARCH_URL.test(s.url||''))).length === 0, '仍有来源指向关键词检索入口');
 ok(data.filter(d => d.sourceStatus === '来源未核验').length === 0, '仍有来源未核验占位记录');
-ok(data.filter(d => (d.sources||[]).some(s => s.status === '可访问')).length >= 1700, '可访问来源覆盖不足 1700 道');
+ok(data.filter(d => (d.sources||[]).some(s => s.status === '可访问')).length >= 1750, '可访问来源覆盖不足 1750 道');
 // v45：来源不得指向搜索页、跳转页或 360 自家风控/聚合页
 ok(data.filter(d => (d.sources||[]).some(s => /(so\.com\/link|sogou\.com\/link|baidu\.com\/link|zhanzhang\.so\.com|ai\.so\.com|image\.baidu|haokan\.baidu|wenku\.so\.com)/i.test(s.url||''))).length === 0, '来源包含跳转页/风控页');
 // v46：可解析的 duration 文本必须与 durationMinutes 一致（天/小时/分钟）
@@ -141,6 +141,10 @@ ok(data.filter(d => /孕妇/.test((d.suitable||[]).join(''))).length === 0, '仍
 ok(data.filter(d => (d.nutritionTags||[]).includes('均衡营养') && /猪肉|牛肉|鸡肉|鱼肉|鸡蛋|豆腐/.test(String(d.ingredients||''))).length === 0, '高蛋白菜仍标“均衡营养”');
 const glutenBad = data.filter(d => /面粉|小麦|面条/.test(String(d.ingredients||'')) && !(d.allergens||[]).includes('麸质'));
 ok(glutenBad.length === 0, `含面粉但未标麸质：${glutenBad.length}`);
+// v47：香油 / 芝麻 / 炼乳 / 毛豆 / 酱油类不得再标「无已知常见过敏原」
+const EXTRA_ALLERGEN_HINT = /(香油|芝麻|麻油|麻酱|炼乳|毛豆|酱油|生抽|老抽|甜面酱|黄豆酱|豆瓣酱)/;
+const extraAllergenBad = data.filter(d => (d.allergens||[]).includes('无已知常见过敏原') && EXTRA_ALLERGEN_HINT.test(String(d.ingredients||'')));
+ok(extraAllergenBad.length === 0, `仍有 ${extraAllergenBad.length} 道含芝麻/奶/大豆却标“无已知常见过敏原”`);
 // 行政区划映射校验
 const adminFile = path.join(ROOT, 'data/administrative_divisions.json');
 if (fs.existsSync(adminFile)) {
@@ -204,7 +208,14 @@ for (const token of ['copyRecipeBtn', 'dataWipe', 'data-stat-type', '恢复默�
 }
 // v46：详情内快捷加入购物清单按钮不得再与顶栏 shopBtn 重名
 ok(html.includes("sb.id='mdShopBtn'") && !/sb\.id='shopBtn'/.test(html), '详情快捷购物按钮 id 仍与顶栏 shopBtn 重复');
-ok(html.includes("APP_VERSION='46.0.0'") && />v46\.0\.0</.test(html), '页面版本号未更新到 v46.0.0');
+// v47：已核引文筛选 / 可点击 KPI / 烹饪模式键盘与提示音
+for (const token of ['onlyQuotes', 'quoteOnly', 'data-kpi', 'playTimerBeep']) {
+  ok(html.includes(token), `v47 能力缺少 ${token}`);
+}
+ok(html.includes("APP_VERSION='47.0.0'") && />v47\.0\.0</.test(html), '页面版本号未更新到 v47.0.0');
+const swJs = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+ok(swJs.includes("ignoreSearch: true"), 'Service Worker 离线数据回退未忽略版本参数');
+ok(swJs.includes("CACHE_NAME = 'cr-v47'"), 'Service Worker 缓存版本未更新到 cr-v47');
 // v45：静态 HTML 不得出现重复 id（新增面板时曾出现过重复挂载）
 {
   const bodyStart = html.indexOf('<body>');
