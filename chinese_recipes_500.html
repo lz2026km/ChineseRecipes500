@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>中华美食千百道 v47.0 · 2282 道中华传统菜谱</title>
+  <title>中华美食千百道 v48.0 · 2282 道中华传统菜谱</title>
   <meta name="description" content="中华美食千百道：收录 2282 道从先秦到近代的传统中华菜谱，含食材、步骤、火候、典故、营养与过敏原信息，可按朝代、食材、菜系、省份、功效筛选。">
   <meta name="theme-color" content="#C8553D">
-  <meta property="og:title" content="中华美食千百道 v47.0 · 2282 道中华传统菜谱">
+  <meta property="og:title" content="中华美食千百道 v48.0 · 2282 道中华传统菜谱">
   <meta property="og:description" content="收录 2282 道中华传统菜谱，可按朝代、省份、城市、食材、菜系、功效与节气筛选，含真实配图、结构化步骤、营养与来源核验。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lz2026km.github.io/ChineseRecipes500/">
@@ -596,6 +596,31 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     .shop-lbl span{overflow-wrap:anywhere}
     .shop-item.done .shop-lbl span{text-decoration:line-through;color:var(--mt)}
     @media(max-width:360px){.mob-tab{padding:6px 4px;min-width:44px}}
+    /* ── v48：今日配餐 ── */
+    .meal-mb{display:none;position:fixed;inset:0;z-index:1200;background:rgba(44,24,16,.58);backdrop-filter:blur(5px);align-items:center;justify-content:center;padding:16px}
+    .meal-mb.on{display:flex}
+    .meal-box{background:var(--sf);border-radius:22px;box-shadow:0 24px 70px rgba(0,0,0,.35);width:min(940px,96vw);max-height:92vh;overflow:auto;padding:20px 22px}
+    .meal-hd{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .meal-hd h3{margin:0;font-size:1.25rem;color:var(--c1);font-family:"Songti SC",SimSun,serif}
+    .meal-date{font-size:.72rem;color:var(--mt);font-weight:400;font-family:inherit;margin-left:6px}
+    .meal-sub{font-size:.78rem;color:var(--mt);margin:6px 0 14px;line-height:1.6}
+    .meal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+    .meal-card{background:var(--bg);border:1px solid var(--bd);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px var(--sh)}
+    .meal-card-hd{display:flex;align-items:center;justify-content:space-between;padding:6px 8px;gap:4px}
+    .meal-slot{font-size:.72rem;font-weight:700;color:var(--c1);white-space:nowrap}
+    .meal-swap{border:1px solid var(--bd);background:var(--sf);color:var(--tx);border-radius:999px;font-size:.68rem;padding:2px 8px;cursor:pointer;white-space:nowrap;transition:all .12s}
+    .meal-swap:hover{border-color:var(--c1);color:var(--c1)}
+    .meal-ci{position:relative;width:100%;aspect-ratio:4/3;background:var(--bd);overflow:hidden}
+    .meal-ci img{width:100%;height:100%;object-fit:cover;display:block}
+    .meal-time{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.55);color:#fff;font-size:.64rem;padding:1px 6px;border-radius:8px}
+    .meal-cb{padding:8px 10px 4px;flex:1}
+    .meal-cn{font-family:"Songti SC",SimSun,serif;font-weight:700;font-size:.92rem;line-height:1.35}
+    .meal-cs{font-size:.68rem;color:var(--mt);margin-top:3px;line-height:1.5}
+    .meal-ops{padding:4px 10px 10px}
+    .meal-ops .v9-btn{width:100%;font-size:.72rem}
+    .meal-ft{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:16px}
+    .meal-ft .v9-btn{font-size:.8rem}
+    @media(max-width:640px){.meal-box{padding:16px 14px;border-radius:18px}.meal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.meal-ft{justify-content:space-between}.meal-ft .v9-btn{flex:1 1 42%}}
     .v9-btn.on{background:var(--c1);color:#fff;border-color:var(--c1)}
     .md-review{font-size:.68rem;padding:2px 8px;border-radius:999px;background:#FFF3CD;color:#8A6D3B;border:1px solid #F0D58A;margin-left:6px;white-space:nowrap}
     .src-list{display:flex;flex-direction:column;gap:6px;margin-top:6px}
@@ -977,7 +1002,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   <span class="dly-rhs" id="dlyRhs"></span>
 </div>
 <header class="hdr">
-  <div class="hdr-tl" id="hdrTl" title="回首页">🍜 中华<span>美食</span>千百道 <span style="font-size:.7rem;color:var(--mt)">v47.0</span> <span style="font-size:.65rem;color:#999">所有者:LZ</span></div>
+  <div class="hdr-tl" id="hdrTl" title="回首页">🍜 中华<span>美食</span>千百道 <span style="font-size:.7rem;color:var(--mt)">v48.0</span> <span style="font-size:.65rem;color:#999">所有者:LZ</span></div>
   <div class="srch-wrap">
     <div class="srch-tabs">
       <button class="srch-tab on" data-tab="name">菜名</button>
@@ -1133,6 +1158,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
       <div class="v10-actions">
         <button class="v10-primary" id="v10Search">🔍 搜索菜名 / 食材 / 功效</button>
         <button class="v10-ghost" id="v10Random">🎲 随机一道</button>
+        <button class="v10-ghost" id="v10Meal">🍱 配一桌</button>
       </div>
       <div class="v10-stats">
         <div><b id="v10Total">955</b><span>道菜谱</span></div>
@@ -1287,7 +1313,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   <div class="row"><span>高对比度</span><input type="checkbox" id="setHC" aria-label="高对比度"></div>
   <div class="row"><span>减少动效</span><input type="checkbox" id="setMotion" aria-label="减少动效"></div>
   <div class="row"><span>主题</span><button class="v9-btn" id="setTheme">切换明暗</button></div>
-  <div class="row"><span>当前版本</span><b id="verNow" style="color:var(--c1)">v47.0.0</b></div>
+  <div class="row"><span>当前版本</span><b id="verNow" style="color:var(--c1)">v48.0.0</b></div>
   <div class="row"><button class="v9-btn" id="verBtn">📜 版本更新日志</button></div>
   <div class="row" style="gap:8px;flex-wrap:wrap"><button class="v9-btn" id="dataExport">💾 备份我的数据</button><label class="v9-btn" style="cursor:pointer;margin:0">📥 恢复备份<input type="file" id="dataImport" accept="application/json,.json" style="display:none"></label></div>
   <div class="row"><span style="font-size:.72rem;color:var(--mt)">备份含收藏、笔记、评分、浏览历史与购物清单</span></div>
@@ -1304,6 +1330,23 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
 <div class="v9-panel" id="statsPanel">
   <div class="row"><h3>📊 数据概览</h3><button class="v9-btn" id="statsClose" aria-label="关闭数据概览">✕</button></div>
   <div id="statsBody" style="flex:1;overflow:auto"></div>
+</div>
+<!-- v48: 今日配餐 -->
+<div class="meal-mb" id="mealModal" role="dialog" aria-modal="true" aria-labelledby="mealTitle">
+  <div class="meal-box">
+    <div class="meal-hd">
+      <h3 id="mealTitle">🍱 今日配餐 <span class="meal-date" id="mealDate"></span></h3>
+      <button class="md-x" id="mealX" aria-label="关闭今日配餐">✕</button>
+    </div>
+    <p class="meal-sub">按「主荤 + 素菜 + 主食 + 汤羹 + 小菜」随机搭配一桌，每天保留同一桌，可单独换菜或换一桌。</p>
+    <div class="meal-grid" id="mealGrid"></div>
+    <div class="meal-ft">
+      <button class="v9-btn" id="mealShop">🛒 加入购物清单</button>
+      <button class="v9-btn" id="mealCopy">📋 复制菜单</button>
+      <button class="v9-btn" id="mealRebuild">🎲 换一桌</button>
+      <button class="v9-btn primary" id="mealClose">好的</button>
+    </div>
+  </div>
 </div>
 <!-- v9: 图鉴资料库 -->
 <div class="v9-panel" id="libPanel">
@@ -3701,6 +3744,7 @@ ${ratingHtml}
   document.getElementById('hdrTl').onclick=()=>{ clearAll(); setView('main'); apply(); };
   document.addEventListener('keydown',e=>{
     if(e.key==='Escape'){
+      if(document.getElementById('mealModal').classList.contains('on')){ closeMealPlanner(); return; }
       if(document.getElementById('cookView').classList.contains('on')){ document.getElementById('cookView').classList.remove('on'); return; }
       const anyPanel=['shopPanel','setPanel','libPanel','verPanel','statsPanel'].some(id=>document.getElementById(id).classList.contains('on'));
       if(anyPanel){ closeV9Panels(); return; }
@@ -4160,6 +4204,10 @@ ${ratingHtml}
       const stb=document.createElement('button'); stb.className='v9-btn'; stb.id='statsTopBtn'; stb.textContent='📊'; stb.title='数据概览'; stb.style.marginLeft='4px';
       stb.onclick=()=>{renderStats(); openV9Panel('statsPanel');}; sortbar.appendChild(stb);
     }
+    if(!document.getElementById('mealTopBtn')){
+      const mbtn=document.createElement('button'); mbtn.className='v9-btn'; mbtn.id='mealTopBtn'; mbtn.textContent='🍱'; mbtn.title='今日配餐：配一桌'; mbtn.style.marginLeft='4px';
+      mbtn.onclick=openMealPlanner; sortbar.appendChild(mbtn);
+    }
     if(!document.getElementById('featuredBtn')){
       const fb=document.createElement('button'); fb.className='v9-btn'+(onlyFeatured?' on':''); fb.id='featuredBtn'; fb.textContent='⭐ 重点'; fb.title='仅看 200 道重点菜';
       fb.style.marginLeft='4px';
@@ -4359,12 +4407,9 @@ ${ratingHtml}
       el.innerHTML=NUTRITION_DATA.map(f=>`<div class="lib-item"><b>${escHtml(f.name)}</b> <span class="muted">${escHtml(f.category)}</span><br>热量 ${f.calories} 千卡 · 蛋白 ${f.protein}g · 脂肪 ${f.fat}g · 碳水 ${f.carbs}g · 纤维 ${f.fiber}g · 钙 ${f.calcium}mg · 铁 ${f.iron}mg<br><span class="muted">功效：</span>${escHtml(f.benefits)}<br><span class="muted">禁忌：</span>${escHtml(f.taboo)}</div>`).join('');
     }
   }
-  function addToShop(d){
-    // v26：按当前人数缩放用量后写入清单，避免只写食材名
-    // v40：与原方 servings 对齐，人数是绝对人数而非倍数
-    const base=Math.max(1, Number(d.servings)||1);
-    const n=parseInt(document.getElementById('personCount')?.value)||base;
-    const mult=n/base;
+  // v48：把一道菜的食材按倍率并入购物清单（不保存/不渲染，由调用方统一处理）
+  function shopPushDish(d, mult){
+    if(!(mult>0)) mult=1;
     const items=splitIngredients(d.standardizedIngredients||d.ingredients);
     items.forEach(x=>{
       const str=String(x).trim(); if(!str) return;
@@ -4379,7 +4424,101 @@ ${ratingHtml}
       // v45：重新加入已买过的食材时恢复为待购
       if(SHOP_DONE.includes(label)) SHOP_DONE=SHOP_DONE.filter(x=>x!==label);
     });
+  }
+  function addToShop(d){
+    // v26：按当前人数缩放用量后写入清单，避免只写食材名
+    // v40：与原方 servings 对齐，人数是绝对人数而非倍数
+    const base=Math.max(1, Number(d.servings)||1);
+    const n=parseInt(document.getElementById('personCount')?.value)||base;
+    shopPushDish(d, n/base);
     save('cbr_shopping',SHOP); save('cbr_shopping_done',SHOP_DONE); renderShop(); openV9Panel('shopPanel');
+  }
+  // ── v48：今日配餐（主荤 + 素菜 + 主食 + 汤羹 + 小菜） ──
+  const MEAL_SLOTS=[
+    {key:'meat', label:'主荤', icon:'🥩', cats:['🥩 肉禽','🐟 水产']},
+    {key:'veg', label:'素菜', icon:'🥬', cats:['🥬 蔬菜','🧈 豆制品','🥚 蛋奶']},
+    {key:'staple', label:'主食', icon:'🍚', cats:['🍚 主食']},
+    {key:'soup', label:'汤羹', icon:'🍲', cats:['🍲 汤羹']},
+    {key:'side', label:'小菜', icon:'🧂', cats:['🧂 咸菜','🍰 甜点']},
+  ];
+  function mealPool(slot){
+    const base=DATA.filter(d=>slot.cats.includes(d.category));
+    const modern=base.filter(d=>d.era==='近代·现代');
+    const p1=modern.length>=8?modern:base;
+    const easy=p1.filter(d=>diffLevel(d.difficulty)<=3);
+    return easy.length>=8?easy:p1;
+  }
+  function pickMealDish(slot, avoidId){
+    const pool=mealPool(slot).filter(d=>!sameId(d.id,avoidId));
+    const list=pool.length?pool:mealPool(slot);
+    return list.length?list[Math.floor(Math.random()*list.length)]:null;
+  }
+  function generateMealPlan(){
+    const plan={date:new Date().toDateString(), slots:{}};
+    for(const slot of MEAL_SLOTS){ const d=pickMealDish(slot); if(d) plan.slots[slot.key]=d.id; }
+    save('cbr_meal_plan',plan);
+    return plan;
+  }
+  let mealPlan=null, __mealLastFocus=null;
+  function getMealPlan(){
+    const today=new Date().toDateString();
+    if(mealPlan && mealPlan.date===today && MEAL_SLOTS.every(s=>findById(DATA,mealPlan.slots[s.key])>=0)) return mealPlan;
+    const saved=load('cbr_meal_plan',null);
+    if(saved && saved.date===today && saved.slots && MEAL_SLOTS.every(s=>findById(DATA,saved.slots[s.key])>=0)){ mealPlan=saved; return mealPlan; }
+    mealPlan=generateMealPlan();
+    return mealPlan;
+  }
+  function mealDish(slot){ const id=mealPlan?.slots?.[slot.key]; const i=findById(DATA,id); return i>=0?DATA[i]:null; }
+  function renderMealGrid(){
+    const grid=document.getElementById('mealGrid'); if(!grid||!mealPlan) return;
+    const today=new Date();
+    const dateEl=document.getElementById('mealDate');
+    if(dateEl) dateEl.textContent=`${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+    grid.innerHTML=MEAL_SLOTS.map(slot=>{
+      const d=mealDish(slot);
+      if(!d) return `<div class="meal-card" data-slot="${slot.key}"><div class="meal-card-hd"><span class="meal-slot">${slot.icon} ${slot.label}</span><button type="button" class="meal-swap" data-swap="${slot.key}">🔄 换</button></div><div class="meal-cb"><div class="meal-cn">暂无候选</div><div class="meal-cs">该分类下暂时没有菜谱</div></div></div>`;
+      const url=safeUrl(d.thumb)||safeUrl(d.image);
+      const stars='★'.repeat(diffLevel(d.difficulty));
+      const sub=[d.cuisine||'', d.province&&d.province!=='全国'?d.province:'', stars].filter(Boolean).join(' · ');
+      return `<article class="meal-card" data-slot="${slot.key}">
+        <div class="meal-card-hd"><span class="meal-slot">${slot.icon} ${slot.label}</span><button type="button" class="meal-swap" data-swap="${slot.key}" aria-label="换一道${slot.label}">🔄 换</button></div>
+        <div class="meal-ci">${url?`<img src="${escHtml(url)}" alt="${escHtml(d.name)}" loading="lazy" decoding="async">`:''}<span class="meal-time">⏱ ${escHtml(d.duration||'—')}</span></div>
+        <div class="meal-cb"><div class="meal-cn">${escHtml(d.name)}</div><div class="meal-cs">${escHtml(sub)}</div></div>
+        <div class="meal-ops"><button type="button" class="v9-btn" data-meal-view="${escHtml(d.id)}">查看做法</button></div>
+      </article>`;
+    }).join('');
+    grid.querySelectorAll('[data-swap]').forEach(btn=>btn.onclick=()=>{
+      const slot=MEAL_SLOTS.find(s=>s.key===btn.dataset.swap); if(!slot) return;
+      const cur=mealPlan.slots[slot.key];
+      const nd=pickMealDish(slot,cur);
+      if(nd){ mealPlan.slots[slot.key]=nd.id; save('cbr_meal_plan',mealPlan); renderMealGrid(); }
+    });
+    grid.querySelectorAll('[data-meal-view]').forEach(btn=>btn.onclick=()=>{
+      closeMealPlanner();
+      openM(btn.dataset.mealView);
+    });
+  }
+  function openMealPlanner(){
+    if(!DATA.length) return;
+    __mealLastFocus=document.activeElement;
+    getMealPlan();
+    renderMealGrid();
+    document.getElementById('mealModal').classList.add('on');
+    document.body.style.overflow='hidden';
+    setTimeout(()=>document.getElementById('mealX')?.focus?.(), 60);
+  }
+  function closeMealPlanner(){
+    const m=document.getElementById('mealModal'); if(!m||!m.classList.contains('on')) return;
+    m.classList.remove('on');
+    if(!mb.classList.contains('on')) document.body.style.overflow='';
+    try{ __mealLastFocus?.focus?.(); }catch(e){}
+  }
+  function mealPlanText(){
+    const lines=['🍱 今日配餐']; const dateEl=document.getElementById('mealDate');
+    if(dateEl&&dateEl.textContent) lines[0]+='（'+dateEl.textContent+'）';
+    MEAL_SLOTS.forEach(slot=>{ const d=mealDish(slot); if(d) lines.push(`${slot.icon} ${slot.label}：${d.name}`); });
+    lines.push('', '来自「中华美食千百道」');
+    return lines.join('\n');
   }
   function initV9(){
     ensureV9Controls();
@@ -4390,6 +4529,20 @@ ${ratingHtml}
     document.getElementById('verClose').onclick=closeV9Panels;
     document.getElementById('statsClose').onclick=closeV9Panels;
     document.getElementById('verBtn').onclick=()=>{renderVersionLog();openV9Panel('verPanel');};
+    // v48：今日配餐入口与弹窗事件
+    document.getElementById('v10Meal')?.addEventListener('click', openMealPlanner);
+    document.getElementById('mealX')?.addEventListener('click', closeMealPlanner);
+    document.getElementById('mealClose')?.addEventListener('click', closeMealPlanner);
+    document.getElementById('mealModal')?.addEventListener('click', e=>{ if(e.target.id==='mealModal') closeMealPlanner(); });
+    document.getElementById('mealRebuild')?.addEventListener('click', ()=>{ mealPlan=generateMealPlan(); renderMealGrid(); });
+    document.getElementById('mealCopy')?.addEventListener('click', ()=>{ if(!mealPlan) getMealPlan(); copyText(mealPlanText(), '今日配餐菜单已复制'); });
+    document.getElementById('mealShop')?.addEventListener('click', ()=>{
+      if(!mealPlan) getMealPlan();
+      let n=0;
+      MEAL_SLOTS.forEach(slot=>{ const d=mealDish(slot); if(d){ shopPushDish(d,1); n++; } });
+      save('cbr_shopping',SHOP); save('cbr_shopping_done',SHOP_DONE); renderShop();
+      closeMealPlanner(); openV9Panel('shopPanel'); toast(`已把 ${n} 道菜的食材加入购物清单`);
+    });
     const verNow=document.getElementById('verNow'); if(verNow) verNow.textContent='v'+APP_VERSION;
     document.querySelectorAll('.lib-tabs button').forEach(b=>{
       b.onclick=()=>{libTab=b.dataset.tab; document.querySelectorAll('.lib-tabs button').forEach(x=>x.classList.toggle('on',x===b)); renderLib();};
@@ -4605,8 +4758,13 @@ ${ratingHtml}
   }
 
   // ── v15.1: 版本信息与更新日志 ──
-  const APP_VERSION='47.0.0';
+  const APP_VERSION='48.0.0';
   const VERSION_LOG=[
+    { v:'48.0.0', date:'2026-12-23', items:[
+      '新增功能：🍱 今日配餐（配一桌）——按「主荤 + 素菜 + 主食 + 汤羹 + 小菜」随机搭一桌，优先近代家常菜与简单难度；支持单菜换一道、换一桌、查看做法、复制菜单、一键将整桌食材加入购物清单；当天方案本地保留（cbr_meal_plan）',
+      '入口：首页 Hero 增加「🍱 配一桌」按钮，列表工具栏增加 🍱 按钮；弹窗自适应桌面与手机，Esc / 点击遮罩可关闭',
+      '数据来源：为剩余 220 道非咸菜以「家常做法」检索 360 候选并逐条 HTTP 验证，新增 54 道菜的可访问来源（59 个页面：豆果美食、简书 13、搜狐 8、什么值得买 4、今日头条 3、9dish 3、网易 2、爱奇艺 2、林芝政府网等）；含可访问来源 1790 → 1844',
+    ]},
     { v:'47.0.0', date:'2026-12-22', items:[
       '数据来源：为剩余 297 道非咸菜检索 360 候选并逐条 HTTP 验证，新增 77 道菜的可访问来源（89 个页面：豆果美食、简书、今日头条、搜狐、什么值得买、美食天下、腾讯新闻、网易、新浪、央视、途牛、爱奇艺等）；含可访问来源 1713 → 1790',
       '过敏原修正：16 道误标「无已知常见过敏原」的菜补标芝麻 / 大豆 / 牛奶 / 麸质，并补「过敏体质者慎食」；新增 fix_allergens_v47 脚本与回归测试',
@@ -4936,7 +5094,7 @@ ${ratingHtml}
   // ── Init ──
   showSk();
   // v8: 本地与生产均从同目录读取；版本号查询参数用于绕过 CDN/SW 缓存
-  const DATA_URL = './recipes_data.json?v=47';
+  const DATA_URL = './recipes_data.json?v=48';
   fetch(DATA_URL)
     .then(r=>{if(!r.ok) throw new Error('Failed to load'); return r.json();})
     .then(d=>{

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T08:07:53.153Z",
+  "generatedAt": "2026-12-23T02:44:19.593Z",
   "total": 2282,
   "completeness": {
     "name": {
@@ -336,9 +336,9 @@
     "maxIdenticalStepGroup": 79
   },
   "sourceStatus": {
-    "检索命中·已验证可访问": 1703,
+    "检索命中·已验证可访问": 1757,
     "已核验·通用工艺参考": 240,
-    "工艺按技法整理·出处待考": 220,
+    "工艺按技法整理·出处待考": 166,
     "官方来源可访问": 87,
     "已核验·权威来源": 32
   },
@@ -383,7 +383,7 @@
   },
   "sourceAudit": {
     "searchEntryLinks": 0,
-    "withAccessibleSource": 1790
+    "withAccessibleSource": 1844
   },
   "topEffects": [
     [

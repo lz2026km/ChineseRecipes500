@@ -83,7 +83,7 @@ ok(data.filter(d => d.sourceStatus === '官方来源可访问' || d.reviewStatus
 const SEARCH_URL = /(\/search\?|keyword=|search\/\?|\?q=)/i;
 ok(data.filter(d => (d.sources||[]).some(s => SEARCH_URL.test(s.url||''))).length === 0, '仍有来源指向关键词检索入口');
 ok(data.filter(d => d.sourceStatus === '来源未核验').length === 0, '仍有来源未核验占位记录');
-ok(data.filter(d => (d.sources||[]).some(s => s.status === '可访问')).length >= 1750, '可访问来源覆盖不足 1750 道');
+ok(data.filter(d => (d.sources||[]).some(s => s.status === '可访问')).length >= 1800, '可访问来源覆盖不足 1800 道');
 // v45：来源不得指向搜索页、跳转页或 360 自家风控/聚合页
 ok(data.filter(d => (d.sources||[]).some(s => /(so\.com\/link|sogou\.com\/link|baidu\.com\/link|zhanzhang\.so\.com|ai\.so\.com|image\.baidu|haokan\.baidu|wenku\.so\.com)/i.test(s.url||''))).length === 0, '来源包含跳转页/风控页');
 // v46：可解析的 duration 文本必须与 durationMinutes 一致（天/小时/分钟）
@@ -212,10 +212,15 @@ ok(html.includes("sb.id='mdShopBtn'") && !/sb\.id='shopBtn'/.test(html), '详情
 for (const token of ['onlyQuotes', 'quoteOnly', 'data-kpi', 'playTimerBeep']) {
   ok(html.includes(token), `v47 能力缺少 ${token}`);
 }
-ok(html.includes("APP_VERSION='47.0.0'") && />v47\.0\.0</.test(html), '页面版本号未更新到 v47.0.0');
+ok(html.includes("{ v:'47.0.0'"), '版本日志缺少 v47.0.0 条目');
 const swJs = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 ok(swJs.includes("ignoreSearch: true"), 'Service Worker 离线数据回退未忽略版本参数');
-ok(swJs.includes("CACHE_NAME = 'cr-v47'"), 'Service Worker 缓存版本未更新到 cr-v47');
+ok(swJs.includes("CACHE_NAME = 'cr-v48'"), 'Service Worker 缓存版本未更新到 cr-v48');
+// v48：今日配餐 / 配一桌
+for (const token of ['mealModal', 'v10Meal', 'mealTopBtn', 'mealGrid', 'mealRebuild', 'mealShop', 'MEAL_SLOTS', 'cbr_meal_plan', 'shopPushDish']) {
+  ok(html.includes(token), `v48 配餐能力缺少 ${token}`);
+}
+ok(html.includes("APP_VERSION='48.0.0'") && />v48\.0\.0</.test(html), '页面版本号未更新到 v48.0.0');
 // v45：静态 HTML 不得出现重复 id（新增面板时曾出现过重复挂载）
 {
   const bodyStart = html.indexOf('<body>');
