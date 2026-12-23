@@ -1,5 +1,5 @@
-/* 中华美食千百道 v49.0 Service Worker */
-const CACHE_NAME = 'cr-v49';
+/* 中华美食千百道 v50.0 Service Worker */
+const CACHE_NAME = 'cr-v50';
 const SHELL = ['./', './index.html', './chinese_recipes_500.html', './manifest.json', './assets/icon.svg'];
 
 self.addEventListener('install', e => {

@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>中华美食千百道 v49.0 · 2282 道中华传统菜谱</title>
+  <title>中华美食千百道 v50.0 · 2282 道中华传统菜谱</title>
   <meta name="description" content="中华美食千百道：收录 2282 道从先秦到近代的传统中华菜谱，含食材、步骤、火候、典故、营养与过敏原信息，可按朝代、食材、菜系、省份、功效筛选。">
   <meta name="theme-color" content="#C8553D">
-  <meta property="og:title" content="中华美食千百道 v49.0 · 2282 道中华传统菜谱">
+  <meta property="og:title" content="中华美食千百道 v50.0 · 2282 道中华传统菜谱">
   <meta property="og:description" content="收录 2282 道中华传统菜谱，可按朝代、省份、城市、食材、菜系、功效与节气筛选，含真实配图、结构化步骤、营养与来源核验。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lz2026km.github.io/ChineseRecipes500/">
   <link rel="canonical" href="https://lz2026km.github.io/ChineseRecipes500/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%8D%9C%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F9E7AE'/%3E%3Cstop offset='1' stop-color='%23AE791F'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M20 20c-3-4 3-7 0-11M32 18c-3-4 3-7 0-11M44 20c-3-4 3-7 0-11' fill='none' stroke='%23E5BA57' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M9 32h46c-.6 11-9.6 19-23 19S9.6 43 9 32z' fill='%23FFFDF7' stroke='url(%23g)' stroke-width='2.4'/%3E%3Cellipse cx='32' cy='32' rx='23' ry='5' fill='url(%23g)'/%3E%3Cpath d='M22 28l20-12M25 30l20-12' stroke='%239A2414' stroke-width='2.8' stroke-linecap='round'/%3E%3Cpath d='M27 51v4h10v-4' fill='url(%23g)'/%3E%3C/svg%3E">
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="assets/icon.svg">
   <script type="application/ld+json">
@@ -41,7 +41,23 @@
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
     html{font-size:18px;scroll-behavior:smooth}
-body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;min-height:100vh;transition:background .3s;color .3s;display:flex;flex-direction:column}
+body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;min-height:100vh;transition:background .3s,color .3s;display:flex;flex-direction:column}
+    /* v50：华丽 SVG 图标系统 */
+    .ic{width:1.15em;height:1.15em;display:inline-block;vertical-align:-.18em;overflow:visible;flex:none;line-height:1}
+    .hdr-tl .ic{width:1.6rem;height:1.6rem;vertical-align:-.38rem;margin-right:2px}
+    .hdr-btn .ic{width:1.3rem;height:1.3rem}
+    .ci-ph .ic,.carousel-ci-ph .ic{width:2.7rem;height:2.7rem}
+    .md-h-ph .ic{width:4.4rem;height:4.4rem}
+    .rel-ci-ph .ic{width:2.2rem;height:2.2rem}
+    .note-thumb .ic{width:2rem;height:2rem}
+    .slide-item-icon .ic{width:1.5rem;height:1.5rem}
+    .era-icon .ic{width:4.3rem;height:4.3rem;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+    .qchip .ic,.md-tg .ic,.tag .ic{width:1.05em;height:1.05em}
+    .flt-body .ic,.mfp-section .ic{width:1.35em;height:1.35em;vertical-align:-.28em}
+    .seasonal-item .ic{width:1rem;height:1rem}
+    .srch-hi .ic{width:1.1rem;height:1.1rem}
+    .era-card .ic{transition:transform .3s}
+    .era-card:hover .ic{transform:scale(1.08)}
 .site-footer{text-align:center;padding:12px;font-size:.75rem;color:var(--mt);border-top:1px solid var(--bd);margin-top:auto}
     /* 水墨纹理背景 */
     body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.015' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:.6}
@@ -991,6 +1007,262 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   </style>
 </head>
 <body>
+<svg class="icon-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F9E7AE"/><stop offset=".5" stop-color="#E5BA57"/><stop offset="1" stop-color="#AE791F"/></linearGradient>
+    <linearGradient id="gRed" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F27A5B"/><stop offset="1" stop-color="#9A2414"/></linearGradient>
+    <linearGradient id="gJade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A9D489"/><stop offset="1" stop-color="#2E5B39"/></linearGradient>
+    <linearGradient id="gPorc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#E7D9BE"/></linearGradient>
+    <linearGradient id="gAmber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7C877"/><stop offset="1" stop-color="#A8591B"/></linearGradient>
+    <linearGradient id="gBronze" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#CBB57E"/><stop offset=".55" stop-color="#8A784A"/><stop offset="1" stop-color="#41543E"/></linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7FB0E0"/><stop offset="1" stop-color="#1E3D70"/></linearGradient>
+    <linearGradient id="gRose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8BAC6"/><stop offset="1" stop-color="#BC1656"/></linearGradient>
+    <linearGradient id="gInk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5C3B26"/><stop offset="1" stop-color="#26140A"/></linearGradient>
+  </defs>
+  <symbol id="i-bowl" viewBox="0 0 64 64">
+    <path d="M20 20c-3-4 3-7 0-11M32 18c-3-4 3-7 0-11M44 20c-3-4 3-7 0-11" fill="none" stroke="url(#gGold)" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+    <path d="M9 32h46c-.6 11-9.6 19-23 19S9.6 43 9 32z" fill="url(#gPorc)" stroke="url(#gGold)" stroke-width="2"/>
+    <ellipse cx="32" cy="32" rx="23" ry="5" fill="url(#gGold)"/>
+    <path d="M22 28l20-12M25 30l20-12" stroke="#9A2414" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M27 51v4h10v-4" fill="url(#gGold)"/>
+    <path d="M17 36c3 6 8 9 15 9s12-3 15-9" fill="none" stroke="#9A2414" stroke-width="1.5" opacity=".45"/>
+    <path d="M24 38c2 3 5 4 8 4s6-1 8-4" fill="none" stroke="#E5BA57" stroke-width="1.5" opacity=".8"/>
+  </symbol>
+  <symbol id="i-meat" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="50" rx="24" ry="6" fill="url(#gGold)"/>
+    <ellipse cx="32" cy="48.5" rx="19.5" ry="4.5" fill="#FFF9EE"/>
+    <path d="M19 25h26a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5H19a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5z" fill="url(#gRed)"/>
+    <path d="M14 32h36M14 38h36" stroke="#F6CBA9" stroke-width="3.4" opacity=".92"/>
+    <rect x="18" y="26.5" width="10" height="4" rx="2" fill="#fff" opacity=".38"/>
+    <path d="M45 22c-2-4 1-7 4-6 2 3 0 6-4 6z" fill="url(#gJade)"/>
+    <circle cx="24" cy="22" r="1.1" fill="#F9E7AE"/><circle cx="30" cy="21" r="1.1" fill="#F9E7AE"/><circle cx="36" cy="22" r="1.1" fill="#F9E7AE"/>
+  </symbol>
+  <symbol id="i-fish" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="50" rx="24" ry="6" fill="url(#gGold)"/>
+    <ellipse cx="32" cy="48.5" rx="19.5" ry="4.5" fill="#FFF9EE"/>
+    <path d="M11 37c7-8 19-10 28-5l6-6v22l-6-6c-9 5-21 3-28-5z" fill="url(#gAmber)" stroke="#8A4B12" stroke-width="1.4"/>
+    <circle cx="19" cy="34.5" r="2.7" fill="#FFFDF7"/><circle cx="19" cy="34.5" r="1.3" fill="#26140A"/>
+    <path d="M27 31c2 2.5 2 6.5 0 9M33 30c2 3 2 8 0 11" stroke="#8A4B12" stroke-width="1.2" fill="none" opacity=".65"/>
+    <path d="M22 27c4-3 9-3 12-1" stroke="url(#gRed)" stroke-width="1.8" fill="none"/>
+    <path d="M26 44c3 2 7 2 10 0" stroke="url(#gRed)" stroke-width="1.5" fill="none" opacity=".8"/>
+  </symbol>
+  <symbol id="i-veg" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="50" rx="23" ry="6" fill="url(#gGold)"/>
+    <ellipse cx="32" cy="48.5" rx="19" ry="4.4" fill="#FFF9EE"/>
+    <path d="M25 47c0-8 1-14 4-19M37 47c0-8-1-14-4-19" stroke="#FFF6E0" stroke-width="7" stroke-linecap="round"/>
+    <path d="M29 30c-7-8-5-17 3-22 6 7 7 16 2 22z" fill="url(#gJade)"/>
+    <path d="M35 30c7-7 8-16 3-21-6 5-9 13-7 19z" fill="url(#gJade)" opacity=".88"/>
+    <path d="M23 39h20" stroke="url(#gRed)" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M32 39l-4 5M32 39l4 5" stroke="url(#gRed)" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-staple" viewBox="0 0 64 64">
+    <path d="M12 30h40c-.6 10-8.6 17-20 17S12.6 40 12 30z" fill="url(#gPorc)" stroke="url(#gGold)" stroke-width="1.8"/>
+    <ellipse cx="32" cy="30" rx="20" ry="4.6" fill="url(#gGold)"/>
+    <path d="M18 30c3-4 6-4 9 0s6 4 9 0 6-4 9 0" stroke="#F1D184" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <path d="M26 26l18-14M30 28l18-14" stroke="#6B3B1F" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M25 47v3h14v-3" fill="url(#gGold)"/>
+    <path d="M20 34c3 5 7 8 12 8s9-3 12-8" fill="none" stroke="#9A2414" stroke-width="1.4" opacity=".4"/>
+  </symbol>
+  <symbol id="i-soup" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="51" rx="16" ry="3.6" fill="url(#gGold)"/>
+    <path d="M13 36h38c-1 9-8.6 14-19 14s-18-5-19-14z" fill="url(#gPorc)" stroke="url(#gGold)" stroke-width="1.8"/>
+    <path d="M13 36c4-6 10.5-9 19-9s15 3 19 9z" fill="url(#gGold)"/>
+    <circle cx="32" cy="24" r="3" fill="url(#gRed)"/>
+    <path d="M20 40c3 4 7 6 12 6s9-2 12-6" fill="none" stroke="#9A2414" stroke-width="1.4" opacity=".4"/>
+    <path d="M8 30c2-2 4-2 6 0M50 30c2-2 4-2 6 0" fill="none" stroke="#E5BA57" stroke-width="1.8" stroke-linecap="round" opacity=".9"/>
+  </symbol>
+  <symbol id="i-dessert" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="51" rx="24" ry="6" fill="url(#gGold)"/>
+    <ellipse cx="32" cy="49.5" rx="19.5" ry="4.5" fill="#FFF9EE"/>
+    <circle cx="32" cy="35" r="15" fill="url(#gAmber)" stroke="#8A4B12" stroke-width="1.4"/>
+    <circle cx="32" cy="35" r="10.5" fill="none" stroke="#8A4B12" stroke-width="1" stroke-dasharray="2 2.5" opacity=".6"/>
+    <g fill="url(#gRose)">
+      <ellipse cx="32" cy="28" rx="2.6" ry="4"/><ellipse cx="32" cy="42" rx="2.6" ry="4"/>
+      <ellipse cx="25" cy="35" rx="4" ry="2.6"/><ellipse cx="39" cy="35" rx="4" ry="2.6"/>
+      <ellipse cx="27" cy="30" rx="3.4" ry="2.2" transform="rotate(-45 27 30)"/>
+      <ellipse cx="37" cy="40" rx="3.4" ry="2.2" transform="rotate(-45 37 40)"/>
+      <ellipse cx="37" cy="30" rx="3.4" ry="2.2" transform="rotate(45 37 30)"/>
+      <ellipse cx="27" cy="40" rx="3.4" ry="2.2" transform="rotate(45 27 40)"/>
+    </g>
+    <circle cx="32" cy="35" r="2.6" fill="url(#gGold)"/>
+  </symbol>
+  <symbol id="i-drink" viewBox="0 0 64 64">
+    <path d="M21 28h22l-3.4 13c-.7 2.8-3.3 4.5-7.6 4.5s-6.9-1.7-7.6-4.5z" fill="url(#gPorc)" stroke="url(#gGold)" stroke-width="1.6"/>
+    <path d="M23.5 31h17l-2.2 8.6c-.5 1.8-2.7 3-6.3 3s-5.8-1.2-6.3-3z" fill="url(#gAmber)"/>
+    <ellipse cx="32" cy="31" rx="8.5" ry="2" fill="#F7C877"/>
+    <path d="M32 45v7M25 52h14" stroke="url(#gGold)" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M8 16c7 5 12 5 18 1" stroke="url(#gInk)" stroke-width="2" fill="none"/>
+    <g fill="url(#gRose)"><circle cx="12" cy="14" r="2.4"/><circle cx="18" cy="12" r="2"/><circle cx="24" cy="15" r="2.2"/></g>
+  </symbol>
+  <symbol id="i-herb" viewBox="0 0 64 64">
+    <path d="M33 22c-4 0-7 3-7 7 0 3 2 4.5 2 7.5 0 5-6 7-6 13.5 0 5.5 5 9 11 9s11-3.5 11-9c0-6.5-6-8.5-6-13.5 0-3 2-4.5 2-7.5 0-4-3-7-7-7z" fill="url(#gJade)" stroke="#2E5B39" stroke-width="1.4"/>
+    <path d="M33 22c0-5 3-8 8-8" stroke="#5C3B26" stroke-width="2" fill="none"/>
+    <path d="M41 14c4 0 7 3 7 7" stroke="#5C3B26" stroke-width="1.6" fill="none"/>
+    <path d="M48 21c4 0 7 3 7 7-4 0-7-3-7-7z" fill="url(#gJade)"/>
+    <path d="M28 37h11" stroke="url(#gRed)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M33 34v7" stroke="#F9E7AE" stroke-width="1.2" opacity=".8"/>
+  </symbol>
+  <symbol id="i-palace" viewBox="0 0 64 64">
+    <path d="M6 27c6-9 15-13 26-13s20 4 26 13" fill="url(#gGold)"/>
+    <path d="M8 27h48" stroke="#8A4B12" stroke-width="2"/>
+    <path d="M12 31h40v3H12z" fill="#9A2414"/>
+    <rect x="16" y="34" width="6" height="18" fill="url(#gRed)"/>
+    <rect x="42" y="34" width="6" height="18" fill="url(#gRed)"/>
+    <rect x="25" y="32" width="14" height="20" rx="1.5" fill="#FFF3DC" stroke="url(#gGold)"/>
+    <circle cx="36" cy="43" r="1.5" fill="#8A4B12"/>
+    <path d="M10 52h44" stroke="url(#gGold)" stroke-width="3"/>
+    <path d="M32 6v8" stroke="url(#gGold)" stroke-width="2"/>
+    <circle cx="32" cy="6" r="2.2" fill="url(#gRed)"/>
+    <circle cx="12" cy="40" r="2.6" fill="url(#gRed)"/><path d="M12 42v5" stroke="#E5BA57" stroke-width="1.6"/>
+    <circle cx="52" cy="40" r="2.6" fill="url(#gRed)"/><path d="M52 42v5" stroke="#E5BA57" stroke-width="1.6"/>
+  </symbol>
+  <symbol id="i-egg" viewBox="0 0 64 64">
+    <path d="M20 46h24l-2 6c-.5 1.6-2 2.4-4 2.4H26c-2 0-3.5-.8-4-2.4z" fill="url(#gGold)"/>
+    <ellipse cx="32" cy="46" rx="12" ry="3.6" fill="#F9E7AE"/>
+    <path d="M32 17c-6.5 0-11 8-11 15 0 5.4 4.6 9.6 11 9.6s11-4.2 11-9.6c0-7-4.5-15-11-15z" fill="url(#gPorc)" stroke="#D9C7A3" stroke-width="1.4"/>
+    <path d="M27 22c-2 3-3 7-3 10.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".75"/>
+    <path d="M45 22c3-3 7-2 8 1-3 2-6 2-8-1z" fill="url(#gJade)"/>
+    <circle cx="20" cy="30" r="1.6" fill="#F9E7AE"/>
+  </symbol>
+  <symbol id="i-tofu" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="51" rx="24" ry="6" fill="url(#gGold)"/>
+    <ellipse cx="32" cy="49.5" rx="19.5" ry="4.5" fill="#FFF9EE"/>
+    <ellipse cx="32" cy="45.5" rx="16" ry="3.6" fill="#8A4B12" opacity=".22"/>
+    <rect x="16" y="36" width="14" height="11" rx="2" fill="#FFFDF4" stroke="#D9C7A3" stroke-width="1.2"/>
+    <rect x="34" y="36" width="14" height="11" rx="2" fill="#FFFAEC" stroke="#D9C7A3" stroke-width="1.2"/>
+    <rect x="25" y="25" width="14" height="11" rx="2" fill="#FFFDF4" stroke="#D9C7A3" stroke-width="1.2"/>
+    <g fill="url(#gJade)"><rect x="19" y="32.5" width="4" height="1.8" rx=".9"/><rect x="38" y="42" width="5" height="1.8" rx=".9"/><rect x="29" y="22" width="4" height="1.8" rx=".9"/></g>
+    <circle cx="23" cy="40" r="1" fill="#F9E7AE"/><circle cx="41" cy="40" r="1" fill="#F9E7AE"/>
+  </symbol>
+  <symbol id="i-pickle" viewBox="0 0 64 64">
+    <path d="M19 27h26v17c0 6-5 10-13 10s-13-4-13-10z" fill="url(#gAmber)" stroke="#6B3B1F" stroke-width="1.4"/>
+    <ellipse cx="32" cy="27" rx="13" ry="3.6" fill="#5C3318"/>
+    <path d="M21 23h22l-2-6H23z" fill="url(#gRed)"/>
+    <path d="M19 27h26" stroke="#F9E7AE" stroke-width="2"/>
+    <path d="M28 18c-2-5 0-8 3-9 2 3 2 6 0 9z" fill="url(#gJade)"/>
+    <path d="M36 18c1-4 4-6 7-5 0 3-2 5-5 6z" fill="url(#gJade)"/>
+    <rect x="27" y="34" width="10" height="8" rx="1.5" fill="#F9E7AE"/>
+    <rect x="29.5" y="36.2" width="5" height="3.6" fill="#9A2414"/>
+    <path d="M23 52c3 2 7 3 9 3s6-1 9-3" fill="none" stroke="#6B3B1F" stroke-width="1.2" opacity=".5"/>
+  </symbol>
+  <symbol id="i-other" viewBox="0 0 64 64">
+    <ellipse cx="32" cy="40" rx="23" ry="13" fill="url(#gPorc)" stroke="url(#gGold)" stroke-width="2"/>
+    <ellipse cx="32" cy="40" rx="16" ry="8.6" fill="none" stroke="#E5BA57" stroke-width="1" opacity=".8"/>
+    <path d="M20 30l24 18M24 26l22 20" stroke="#8A4B12" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="32" cy="39" r="4.2" fill="url(#gRose)"/>
+    <g fill="url(#gRose)"><ellipse cx="32" cy="32.5" rx="2.4" ry="3.6"/><ellipse cx="32" cy="45.5" rx="2.4" ry="3.6"/><ellipse cx="25.5" cy="39" rx="3.6" ry="2.4"/><ellipse cx="38.5" cy="39" rx="3.6" ry="2.4"/></g>
+    <circle cx="32" cy="39" r="1.8" fill="url(#gGold)"/>
+  </symbol>
+  <symbol id="i-era-ancient" viewBox="0 0 64 64">
+    <path d="M11 23h42" stroke="#CBB57E" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M14 25h36v8c0 8-8 14-18 14s-18-6-18-14z" fill="url(#gBronze)" stroke="#2E3426" stroke-width="1.6"/>
+    <path d="M14 23c-6-1-9 3-8 9M50 23c6-1 9 3 8 9" fill="none" stroke="#A9925A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M19 44l-4 11M32 46v9M45 44l4 11" stroke="#5E5233" stroke-width="5" stroke-linecap="round"/>
+    <path d="M20 31c4-2.5 8-2.5 12 0s8 2.5 12 0" fill="none" stroke="#33402E" stroke-width="1.8" opacity=".9"/>
+    <circle cx="24" cy="30" r="1.6" fill="#23301F"/><circle cx="40" cy="30" r="1.6" fill="#23301F"/>
+    <path d="M25 36c2 2 5 3 7 3s5-1 7-3" fill="none" stroke="#33402E" stroke-width="1.4" opacity=".7"/>
+    <path d="M18 26c3 1 6 1 9 0" stroke="#E3D6A8" stroke-width="1.2" opacity=".8"/>
+    <path d="M14 25h36" stroke="#E3D6A8" stroke-width="1.2" opacity=".6"/>
+  </symbol>
+  <symbol id="i-era-tang" viewBox="0 0 64 64">
+    <g fill="url(#gRose)" opacity=".95">
+      <ellipse cx="32" cy="20" rx="7" ry="11"/><ellipse cx="32" cy="44" rx="7" ry="11"/>
+      <ellipse cx="20" cy="32" rx="11" ry="7"/><ellipse cx="44" cy="32" rx="11" ry="7"/>
+      <ellipse cx="23" cy="23" rx="9" ry="6" transform="rotate(45 23 23)"/>
+      <ellipse cx="41" cy="41" rx="9" ry="6" transform="rotate(45 41 41)"/>
+      <ellipse cx="41" cy="23" rx="9" ry="6" transform="rotate(-45 41 23)"/>
+      <ellipse cx="23" cy="41" rx="9" ry="6" transform="rotate(-45 23 41)"/>
+    </g>
+    <g fill="url(#gGold)">
+      <ellipse cx="32" cy="26" rx="5" ry="8"/><ellipse cx="32" cy="38" rx="5" ry="8"/>
+      <ellipse cx="26" cy="32" rx="8" ry="5"/><ellipse cx="38" cy="32" rx="8" ry="5"/>
+    </g>
+    <circle cx="32" cy="32" r="5" fill="#B0121B"/>
+    <g fill="#F9E7AE"><circle cx="32" cy="29" r="1"/><circle cx="29" cy="33" r="1"/><circle cx="35" cy="33" r="1"/><circle cx="32" cy="35.5" r="1"/></g>
+    <path d="M32 47c0 6-4 9-9 10M32 47c0 6 4 9 9 10" fill="none" stroke="#2E5B39" stroke-width="2"/>
+  </symbol>
+  <symbol id="i-era-song" viewBox="0 0 64 64">
+    <path d="M12 36h40c-.7 10-9 17-20 17s-19.3-7-20-17z" fill="url(#gJade)" stroke="#1F4A2E" stroke-width="1.4"/>
+    <ellipse cx="32" cy="36" rx="20" ry="4.4" fill="#CFE8C0" stroke="#1F4A2E" stroke-width="1.2"/>
+    <path d="M8 24c8 4 14 2 20-2" fill="none" stroke="#3A2418" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M18 26c0 5-2 8-6 10" fill="none" stroke="#3A2418" stroke-width="1.8"/>
+    <g fill="url(#gRose)"><circle cx="12" cy="20" r="2.6"/><circle cx="18" cy="17" r="2.2"/><circle cx="24" cy="20" r="2.4"/><circle cx="9" cy="24" r="2"/></g>
+    <g fill="#F9E7AE"><circle cx="12" cy="20" r=".8"/><circle cx="18" cy="17" r=".7"/><circle cx="24" cy="20" r=".8"/></g>
+    <path d="M24 39c4 3 12 3 16 0" fill="none" stroke="#2E5B39" stroke-width="1.2" opacity=".6"/>
+  </symbol>
+  <symbol id="i-era-yuan" viewBox="0 0 64 64">
+    <rect x="27" y="8" width="10" height="4" rx="1.5" fill="url(#gGold)"/>
+    <path d="M32 12v6" stroke="#8A4B12" stroke-width="1.6"/>
+    <ellipse cx="32" cy="33" rx="13" ry="15" fill="url(#gRed)"/>
+    <path d="M19 28c8 3 18 3 26 0M19 38c8 3 18 3 26 0" fill="none" stroke="#7A1509" stroke-width="1.2" opacity=".55"/>
+    <rect x="25" y="46" width="14" height="4" rx="1.5" fill="url(#gGold)"/>
+    <path d="M32 50v7M28 57l4 3 4-3" fill="none" stroke="url(#gRed)" stroke-width="2"/>
+    <path d="M19 33c0-8 6-13 13-13s13 5 13 13" fill="none" stroke="#F9E7AE" stroke-width="1.2" opacity=".6"/>
+  </symbol>
+  <symbol id="i-era-ming" viewBox="0 0 64 64">
+    <path d="M27 12h10v6c8 3.5 13 10 13 17 0 10-8 17-18 17s-18-7-18-17c0-7 5-13.5 13-17z" fill="url(#gPorc)" stroke="#9FB6D6" stroke-width="1.4"/>
+    <path d="M27 12h10" stroke="#1E3D70" stroke-width="2.4"/>
+    <path d="M24 24c5 3 11 3 16 0" fill="none" stroke="url(#gBlue)" stroke-width="2"/>
+    <path d="M20 34c6-4 18-4 24 0M19 42c7 4 19 4 26 0" fill="none" stroke="url(#gBlue)" stroke-width="2" opacity=".9"/>
+    <g fill="url(#gBlue)" opacity=".85"><circle cx="26" cy="38" r="1.6"/><circle cx="32" cy="39" r="1.6"/><circle cx="38" cy="38" r="1.6"/></g>
+    <path d="M22 47c6 4 14 4 20 0" fill="none" stroke="url(#gBlue)" stroke-width="2"/>
+    <ellipse cx="32" cy="52" rx="12" ry="2.6" fill="#E7D9BE"/>
+  </symbol>
+  <symbol id="i-era-qing" viewBox="0 0 64 64">
+    <path d="M16 48c10-7 20-17 26-28" stroke="url(#gGold)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M42 20c-3-7 1-13 8-13 7 0 11 6 8 12 6 0 9 5 7 10-2 5-8 6-12 3-2 5-8 7-12 4-5-4-5-10 1-16z" fill="url(#gJade)" stroke="#1F4A2E" stroke-width="1.2"/>
+    <path d="M45 18c2-3 6-3 8 0M52 26c3 1 5 4 4 7" fill="none" stroke="#A9D489" stroke-width="1.4" opacity=".8"/>
+    <path d="M16 48c-3 3-4 6-3 10" fill="none" stroke="url(#gRed)" stroke-width="2.4"/>
+    <path d="M11 58h6M12 60h4" stroke="url(#gRed)" stroke-width="1.4"/>
+  </symbol>
+  <symbol id="i-era-modern" viewBox="0 0 64 64">
+    <rect x="12" y="20" width="40" height="28" rx="6" fill="url(#gRed)"/>
+    <rect x="16" y="24" width="32" height="11" rx="3" fill="#FFF3DC" stroke="#8A4B12" stroke-width="1"/>
+    <path d="M20 16l12 6M44 16l-12 6" stroke="#8A4B12" stroke-width="2" stroke-linecap="round"/>
+    <path d="M16 40h32" stroke="url(#gGold)" stroke-width="2.4"/>
+    <rect x="20" y="43" width="24" height="4" rx="2" fill="url(#gGold)"/>
+    <circle cx="21" cy="51" r="3.6" fill="#3A2418"/><circle cx="43" cy="51" r="3.6" fill="#3A2418"/>
+    <circle cx="21" cy="51" r="1.4" fill="#F9E7AE"/><circle cx="43" cy="51" r="1.4" fill="#F9E7AE"/>
+    <circle cx="24" cy="21" r="2" fill="#F9E7AE"/><circle cx="40" cy="21" r="2" fill="#F9E7AE"/>
+  </symbol>
+  <symbol id="i-heart" viewBox="0 0 64 64">
+    <path d="M32 53C17 43 9 34 9 24c0-7.4 5.4-13 12.6-13 4.3 0 8.2 2.1 10.4 5.8C34.2 13.1 38.1 11 42.4 11 49.6 11 55 16.6 55 24c0 10-8 19-23 29z" fill="url(#gRed)" stroke="#8E1F11" stroke-width="1.6"/>
+    <path d="M18 20c-2.4 1.6-3.8 4-3.8 6.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+  </symbol>
+  <symbol id="i-scroll" viewBox="0 0 64 64">
+    <path d="M17 12h27a4 4 0 0 1 4 4v29a7 7 0 0 0 7 7H23a7 7 0 0 1-7-7z" fill="url(#gPorc)" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M17 12a6 6 0 0 0-6 6v4h6M48 45h7" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M25 23h15M25 30h15M25 37h10" stroke="url(#gRed)" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-note" viewBox="0 0 64 64">
+    <path d="M15 13h25a3 3 0 0 1 3 3v25a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3V16a3 3 0 0 1 3-3z" fill="url(#gPorc)" stroke="currentColor" stroke-width="2"/>
+    <path d="M20 22h16M20 29h16M20 36h10" stroke="var(--mt)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M44 30l6 6-12 12-7 1 1-7z" fill="url(#gRed)" stroke="#8E1F11" stroke-width="1.4" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-cart" viewBox="0 0 64 64">
+    <path d="M8 14h7l7 26h25l6-18H19" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21 22h28" stroke="url(#gGold)" stroke-width="2" opacity=".8"/>
+    <circle cx="25" cy="49" r="4.2" fill="url(#gRed)" stroke="#8E1F11" stroke-width="1.2"/>
+    <circle cx="45" cy="49" r="4.2" fill="url(#gRed)" stroke="#8E1F11" stroke-width="1.2"/>
+  </symbol>
+  <symbol id="i-moon" viewBox="0 0 64 64">
+    <path d="M39 9a23 23 0 1 0 16 34A19 19 0 0 1 39 9z" fill="url(#gGold)" stroke="#AE791F" stroke-width="1.2"/>
+    <circle cx="48" cy="15" r="1.8" fill="#F9E7AE"/><circle cx="55" cy="24" r="1.2" fill="#F9E7AE"/>
+  </symbol>
+  <symbol id="i-sun" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="12" fill="url(#gGold)" stroke="#AE791F" stroke-width="1.2"/>
+    <g stroke="url(#gGold)" stroke-width="3" stroke-linecap="round"><path d="M32 8v7M32 49v7M8 32h7M49 32h7M15 15l5 5M44 44l5 5M49 15l-5 5M20 44l-5 5"/></g>
+  </symbol>
+  <symbol id="i-music" viewBox="0 0 64 64">
+    <path d="M27 45V16l21-4v29" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+    <circle cx="20" cy="46" r="7" fill="url(#gRed)"/><circle cx="41" cy="42" r="7" fill="url(#gRed)"/>
+  </symbol>
+  <symbol id="i-bell" viewBox="0 0 64 64">
+    <path d="M32 10c-9 0-15 6.6-15 15 0 8-2.6 11.6-6 14.6-1 .9-.4 2.9 1 2.9h40c1.4 0 2-2 1-2.9-3.4-3-6-6.6-6-14.6 0-8.4-6-15-15-15z" fill="url(#gGold)" stroke="#AE791F" stroke-width="1.4"/>
+    <path d="M27 48a5.4 5.4 0 0 0 10 0" fill="url(#gRed)"/>
+    <circle cx="32" cy="8" r="2.4" fill="url(#gRed)"/>
+  </symbol>
+</svg>
 <a class="skip-link" href="#main">跳到主要内容</a>
 <div class="sr-only" id="liveRegion" aria-live="polite" aria-atomic="true"></div>
 <div class="aurora"></div>
@@ -1002,7 +1274,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   <span class="dly-rhs" id="dlyRhs"></span>
 </div>
 <header class="hdr">
-  <div class="hdr-tl" id="hdrTl" title="回首页">🍜 中华<span>美食</span>千百道 <span style="font-size:.7rem;color:var(--mt)">v49.0</span> <span style="font-size:.65rem;color:#999">所有者:LZ</span></div>
+  <div class="hdr-tl" id="hdrTl" title="回首页"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-bowl"></use></svg> 中华<span>美食</span>千百道 <span style="font-size:.7rem;color:var(--mt)">v50.0</span> <span style="font-size:.65rem;color:#999">所有者:LZ</span></div>
   <div class="srch-wrap">
     <div class="srch-tabs">
       <button class="srch-tab on" data-tab="name">菜名</button>
@@ -1019,11 +1291,11 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   </div>
   <div class="hdr-actions">
     <button class="hdr-btn" id="favBtn" title="收藏夹" aria-label="收藏夹">
-      ❤️<span class="bdg" id="favBdg" style="display:none">0</span>
+      <svg class="ic" aria-hidden="true" focusable="false"><use href="#i-heart"></use></svg><span class="bdg" id="favBdg" style="display:none">0</span>
     </button>
-    <button class="hdr-btn" id="shopBtn" title="购物清单" aria-label="购物清单">🛒</button>
-    <button class="hdr-btn" id="themeBtn" title="切换主题" aria-label="切换深色模式">🌙</button>
-    <button class="hdr-btn music-btn" id="musicBtn" title="背景音乐" aria-label="背景音乐">🎵</button>
+    <button class="hdr-btn" id="shopBtn" title="购物清单" aria-label="购物清单"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cart"></use></svg></button>
+    <button class="hdr-btn" id="themeBtn" title="切换主题" aria-label="切换深色模式"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-moon"></use></svg></button>
+    <button class="hdr-btn music-btn" id="musicBtn" title="背景音乐" aria-label="背景音乐"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-music"></use></svg></button>
   </div>
   <button class="btn-rnd" id="rnd">🎲 随便看看</button>
   <button class="btn-mob-filter" id="mobFilterBtn" aria-label="打开筛选面板">🔍 筛选</button>
@@ -1313,7 +1585,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   <div class="row"><span>高对比度</span><input type="checkbox" id="setHC" aria-label="高对比度"></div>
   <div class="row"><span>减少动效</span><input type="checkbox" id="setMotion" aria-label="减少动效"></div>
   <div class="row"><span>主题</span><button class="v9-btn" id="setTheme">切换明暗</button></div>
-  <div class="row"><span>当前版本</span><b id="verNow" style="color:var(--c1)">v49.0.0</b></div>
+  <div class="row"><span>当前版本</span><b id="verNow" style="color:var(--c1)">v50.0.0</b></div>
   <div class="row"><button class="v9-btn" id="verBtn">📜 版本更新日志</button></div>
   <div class="row" style="gap:8px;flex-wrap:wrap"><button class="v9-btn" id="dataExport">💾 备份我的数据</button><label class="v9-btn" style="cursor:pointer;margin:0">📥 恢复备份<input type="file" id="dataImport" accept="application/json,.json" style="display:none"></label></div>
   <div class="row"><span style="font-size:.72rem;color:var(--mt)">备份含收藏、笔记、评分、浏览历史与购物清单</span></div>
@@ -1427,6 +1699,20 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   ];
 
   function escHtml(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+  // v50：华丽 SVG 图标（分类 / 朝代 / 类型），以 <use> 引用页面顶部 sprite
+  function svgIcon(id){ return `<svg class="ic" aria-hidden="true" focusable="false"><use href="#${id}"></use></svg>`; }
+  const CAT_ICON_IDS={'🥩 肉禽':'i-meat','🐟 水产':'i-fish','🥚 蛋奶':'i-egg','🧈 豆制品':'i-tofu','🥬 蔬菜':'i-veg','🍚 主食':'i-staple','🍲 汤羹':'i-soup','🍰 甜点':'i-dessert','🍶 酒饮':'i-drink','🌿 药膳':'i-herb','🏛️ 官府菜':'i-palace','🍽️ 其他':'i-other','🧂 咸菜':'i-pickle'};
+  const catIconId = cat => CAT_ICON_IDS[cat] || 'i-other';
+  // 图片加载失败时用对应图标占位（替代原先内联 onerror 字符串，避免属性转义问题）
+  document.addEventListener('error', (e)=>{
+    const img=e.target;
+    if(!img || img.tagName!=='IMG' || !img.dataset || !img.dataset.icon) return;
+    const box=img.parentElement; if(!box) return;
+    const ph=document.createElement('div');
+    ph.className=img.dataset.ph||'ci-ph';
+    ph.innerHTML=svgIcon(img.dataset.icon);
+    box.replaceChildren(ph);
+  }, true);
   // v8: 统一 id / 难度 / 步骤 / URL 处理，避免类型混用导致的功能失效
   function sameId(a,b){ return String(a)===String(b); }
   function findById(arr,id){ return arr.findIndex(d=>sameId(d.id,id)); }
@@ -1487,7 +1773,8 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   }
   function applyTheme(dark){
     document.documentElement.dataset.theme = dark ? 'dark' : '';
-    document.getElementById('themeBtn').textContent = dark ? '☀️' : '🌙';
+    const tb=document.getElementById('themeBtn');
+    if(tb){ tb.innerHTML=svgIcon(dark?'i-sun':'i-moon'); tb.setAttribute('aria-label', dark?'切换浅色模式':'切换深色模式'); }
     save(LS_THEME, dark);
   }
   // manual override flag
@@ -1526,9 +1813,9 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     const start=carouselIdx*CAROUSEL_COUNT;
     const slice=carouselPool.slice(start,start+CAROUSEL_COUNT);
     track.innerHTML=slice.map((d,i)=>{
-      const icon=CAT_ICONS[d.category]||'🍽️';
+      const iconId=catIconId(d.category);
       const imgUrl=safeUrl(d.image);
-      const ph=imgUrl?`<img src="${escHtml(imgUrl)}" alt="${escHtml(d.name)}" onerror="this.parentElement.innerHTML='<div class=carousel-ci-ph>${icon}</div>'">`:`<div class="carousel-ci-ph">${icon}</div>`;
+      const ph=imgUrl?`<img src="${escHtml(imgUrl)}" alt="${escHtml(d.name)}" data-icon="${iconId}" data-ph="carousel-ci-ph">`:`<div class="carousel-ci-ph">${svgIcon(iconId)}</div>`;
       return `<div class="carousel-card" data-id="${escHtml(d.id)}">
         <div class="carousel-ci">${ph}</div>
         <div class="carousel-cb">
@@ -1833,7 +2120,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   histBtn.className = 'hdr-btn';
   histBtn.id = 'histBtn';
   histBtn.title = '浏览历史';
-  histBtn.innerHTML = '📜<span class="bdg" id="histBdg" style="display:none">0</span>';
+  histBtn.innerHTML = svgIcon('i-scroll')+'<span class="bdg" id="histBdg" style="display:none">0</span>';
   histBtn.onclick = ()=>{
     renderHistPanel();
     openSlidePanel('histPanel');
@@ -1844,7 +2131,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   notesBtn.className = 'hdr-btn';
   notesBtn.id = 'notesBtn';
   notesBtn.title = '我的做菜笔记';
-  notesBtn.innerHTML = '📝<span class="bdg" id="notesBdg" style="display:none">0</span>';
+  notesBtn.innerHTML = svgIcon('i-note')+'<span class="bdg" id="notesBdg" style="display:none">0</span>';
   notesBtn.onclick = ()=>{ setMobTab('notes'); setView('notes'); };
   histBtn.after(notesBtn);
   function updateNoteBdg(){
@@ -2310,7 +2597,7 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
   function showEraCover(){
     const eraCnt={};
     DATA.forEach(d=>{ eraCnt[d.era]=(eraCnt[d.era]||0)+1; });
-    const ERA_ICONS={'先秦·汉·魏晋':'🎋','唐代':'🍃','元代':'🏮','唐代（续）':'🍃','宋代':'🌸','宋代（续）':'🌸','明代':'🏛️','清代':'🎎','近代·现代':'🚂'};
+    const ERA_ICONS={'先秦·汉·魏晋':svgIcon('i-era-ancient'),'唐代':svgIcon('i-era-tang'),'唐代（续）':svgIcon('i-era-tang'),'宋代':svgIcon('i-era-song'),'宋代（续）':svgIcon('i-era-song'),'元代':svgIcon('i-era-yuan'),'明代':svgIcon('i-era-ming'),'清代':svgIcon('i-era-qing'),'近代·现代':svgIcon('i-era-modern')};
     const coverHtml = `<div class="era-cover" id="eraCover">${
       ERAS.filter(e=>e!=='全部').map(era=>{
         const c=eraCnt[era]||0;
@@ -2539,14 +2826,10 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     '🍽️ 其他':['🍽️ 其他'],
   };
   const TYPE_ICONS = {
-    '🥩 荤菜水产':'🥩','🥬 素菜主食':'🥬','🍲 汤羹甜点':'🍲',
-    '🍵 酒饮药膳':'🍵','🍽️ 其他':'🍽️'
+    '🥩 荤菜水产':svgIcon('i-meat'),'🥬 素菜主食':svgIcon('i-veg'),'🍲 汤羹甜点':svgIcon('i-soup'),
+    '🍵 酒饮药膳':svgIcon('i-drink'),'🍽️ 其他':svgIcon('i-other')
   };
-  const CAT_ICONS={
-    '🥩 肉禽':'🥩','🐟 水产':'🐟','🥚 蛋奶':'🥚','🧈 豆制品':'🧈',
-    '🥬 蔬菜':'🥬','🍚 主食':'🍚','🍲 汤羹':'🍲','🍰 甜点':'🍰',
-    '🍶 酒饮':'🍶','🌿 药膳':'🌿','🏛️ 官府菜':'🏛️','🍽️ 其他':'🍽️','🧂 咸菜':'🧂'
-  };
+  const CAT_ICONS=Object.fromEntries(Object.entries(CAT_ICON_IDS).map(([k,v])=>[k,svgIcon(v)]));
   const ERA_COLORS={
     '先秦·汉·魏晋':'#6b4c11',
     '唐代':'#8b4513',
@@ -3275,11 +3558,11 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     // v7.5: 收藏>=6时按类别分组
     if(FAVS.length>=6){
       const grp={};
-      favData.forEach(d=>{ const c=d.category.split(' ')[0]; (grp[c]=grp[c]||[]).push(d); });
+      favData.forEach(d=>{ const c=d.category; (grp[c]=grp[c]||[]).push(d); });
       Object.entries(grp).forEach(([cat,items])=>{
         const hdr=document.createElement('div');
         hdr.className='rel-tl';
-        hdr.textContent=`${CAT_ICONS[cat]||'🍽️'} ${cat} (${items.length})`;
+        hdr.innerHTML=`${CAT_ICONS[cat]||svgIcon('i-other')} ${escHtml(cat.split(' ')[1]||cat)} (${items.length})`;
         g2.appendChild(hdr);
         items.forEach(d=>{
           const card=makeCard(d,0);
@@ -3422,13 +3705,13 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     c.setAttribute('tabindex','0');
     c.dataset.i=i; c.dataset.id=d.id;
     c.style.setProperty('--card-c', CUISINE_COLOR[d.cuisine]||'var(--c1)');
-    const icon=CAT_ICONS[d.category]||'🍽️';
-    const ph=`<div class=ci-ph>${icon}</div>`;
+    const iconId=catIconId(d.category);
+    const ph=`<div class=ci-ph>${svgIcon(iconId)}</div>`;
     const imgUrl=safeUrl(d.thumb)||safeUrl(d.image);
     const fullUrl=safeUrl(d.image);
     // v49：高 DPI / 2K 屏用原图作 2x 源，普通屏仍加载 320px 缩略图
     const srcset = imgUrl && fullUrl && fullUrl!==imgUrl ? ` srcset="${escHtml(imgUrl)} 1x, ${escHtml(fullUrl)} 2x"` : '';
-    const img=imgUrl?`<img src="${escHtml(imgUrl)}"${srcset} data-full="${escHtml(fullUrl)}" alt="${escHtml(d.name)}" loading="${i<6?'eager':'lazy'}" fetchpriority="${i<4?'high':'auto'}" decoding="async" onerror="this.parentElement.innerHTML='${ph}'">`:ph;
+    const img=imgUrl?`<img src="${escHtml(imgUrl)}"${srcset} data-full="${escHtml(fullUrl)}" alt="${escHtml(d.name)}" loading="${i<6?'eager':'lazy'}" fetchpriority="${i<4?'high':'auto'}" decoding="async" data-icon="${iconId}" data-ph="ci-ph">`:ph;
     const eraShort=escHtml(String(d.era).split('·')[0].split('（')[0]);
     const eraColor=ERA_COLORS[d.era]||'var(--c1)';
     const diffStars = '★'.repeat(diffLevel(d.difficulty));
@@ -3501,9 +3784,9 @@ body{font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei
     mIdx = realIdx; const d = filtered[mIdx];
     document.getElementById('mdId').textContent=`#${d.id} ${d.name}`;
     updateMdFavBtn(d.id);
-    const icon=CAT_ICONS[d.category]||'🍽️';
+    const iconId=catIconId(d.category);
     const imgUrl=safeUrl(d.image);
-    const ph2=imgUrl?`<img src="${escHtml(imgUrl)}" alt="${escHtml(d.name)}" onerror="this.parentElement.innerHTML='<div class=md-h-ph>${icon}</div>'">`:`<div class="md-h-ph">${icon}</div>`;
+    const ph2=imgUrl?`<img src="${escHtml(imgUrl)}" alt="${escHtml(d.name)}" data-icon="${iconId}" data-ph="md-h-ph">`:`<div class="md-h-ph">${svgIcon(iconId)}</div>`;
     const srcLabel=cleanSource(d.source);
     const srcHtml=srcLabel?`<span class="md-by">📖 ${escHtml(srcLabel)}</span>`:'';
     document.getElementById('mdH').innerHTML=ph2+`<span class="md-bdg">${escHtml(d.era)}</span>${srcHtml}${d.imageCredit?`<span style="font-size:.63rem;opacity:.65;margin-left:6px">🖼️ ${escHtml(d.imageCredit)}</span>`:''}`;
@@ -3598,9 +3881,9 @@ ${ratingHtml}
     if(rels.length){
       bd+=`<div class="md-rel"><div class="rel-tl">相关推荐</div><div class="rel-grd">`;
       rels.forEach(r=>{
-        const rIcon=CAT_ICONS[r.category]||'🍽️';
+        const rIconId=catIconId(r.category);
         const rUrl=safeUrl(r.image);
-        const rPh=rUrl?`<img src="${escHtml(rUrl)}" alt="${escHtml(r.name)}" onerror="this.parentElement.innerHTML='<div class=rel-ci-ph>${rIcon}</div>'">`:`<div class="rel-ci-ph">${rIcon}</div>`;
+        const rPh=rUrl?`<img src="${escHtml(rUrl)}" alt="${escHtml(r.name)}" data-icon="${rIconId}" data-ph="rel-ci-ph">`:`<div class="rel-ci-ph">${svgIcon(rIconId)}</div>`;
         bd+=`<div class="rel-cr" role="button" tabindex="0" aria-label="查看${escHtml(r.name)}" data-rel="${escHtml(r.id)}">
           <div class="rel-ci">${rPh}<div class="rel-ci-overlay"><span>查看详情 →</span></div></div>
           <div class="rel-cb"><div class="rel-cn">${escHtml(r.name)}</div><div class="rel-cs">${escHtml(cleanSource(r.source)||r.era)}</div></div>
@@ -3930,7 +4213,7 @@ ${ratingHtml}
     const btn=document.getElementById('musicBtn');
     const wrap=document.getElementById('waveWrap');
     if(musicOn){
-      btn.textContent='🔔'; btn.classList.add('on');
+      btn.innerHTML=svgIcon('i-bell'); btn.classList.add('on');
       wrap.style.display='flex';
       startDrone();
       startMelodyLoop();
@@ -3942,7 +4225,7 @@ ${ratingHtml}
       waveCtx=waveCanvas.getContext('2d');
       drawWave();
     } else {
-      btn.textContent='🎵'; btn.classList.remove('on');
+      btn.innerHTML=svgIcon('i-music'); btn.classList.remove('on');
       wrap.style.display='none';
       if(waveAnimId) cancelAnimationFrame(waveAnimId);
       bellTimers.forEach(t=>clearTimeout(t)); bellTimers=[];
@@ -3954,7 +4237,7 @@ ${ratingHtml}
   }
 
   document.getElementById('musicBtn').onclick=toggleMusic;
-  if(localStorage.getItem(LS_MUSIC)==='1'){ musicOn=true; document.getElementById('musicBtn').textContent='🔔'; document.getElementById('musicBtn').classList.add('on'); }
+  if(localStorage.getItem(LS_MUSIC)==='1'){ musicOn=true; document.getElementById('musicBtn').innerHTML=svgIcon('i-bell'); document.getElementById('musicBtn').classList.add('on'); }
 
   // ── v2.5 增强功能 ──
 
@@ -4802,8 +5085,17 @@ ${ratingHtml}
   }
 
   // ── v15.1: 版本信息与更新日志 ──
-  const APP_VERSION='49.0.0';
+  const APP_VERSION='50.0.0';
   const VERSION_LOG=[
+    { v:'50.0.0', date:'2026-12-23', items:[
+      '视觉大改：新增手绘 SVG 图标系统，13 个分类图标（肉禽、水产、蛋奶、豆制品、蔬菜、主食、汤羹、甜点、酒饮、药膳、官府菜、咸菜、其他）全部替换原 emoji',
+      '视觉大改：7 个朝代封面图标重绘为青铜鼎、牡丹、青瓷碗、灯笼、青花瓷、如意、老式电车；5 个食材大类图标同步替换',
+      '品牌与收藏图标：页头改为金边青花碗图标，favicon 换成同款碗形 SVG，不再使用 emoji',
+      '图标风格：以金、朱砂、青瓷、翡翠四色渐变与细腻描边统一，贴合中华美食气质',
+      '审计修复：收藏夹按分类分组的标题此前显示为「🍽️ 🥩」，现改为正确的分类图标与名称',
+      '健壮性：图片加载失败的占位方式改为统一错误监听 + data-icon，避免内联 onerror 的转义风险',
+      'CSS 修复：body 过渡属性的书写错误（color .3s 写在 transition 外）',
+    ]},
     { v:'49.0.0', date:'2026-12-23', items:[
       '贴图大升级：从原始直链重新下载 1950 张原图，逐张比较分辨率后把 1040 道菜的配图替换为更高清版本（最长边 1080px、渐进式 JPEG），并重建对应缩略图；素材总量 131.5MB → 194.7MB',
       '高分屏适配：卡片图改为 srcset（320px 缩略图 1x + 高清原图 2x），2K / Retina 屏不再糊；4K 屏同样受益',
@@ -5146,7 +5438,7 @@ ${ratingHtml}
   // ── Init ──
   showSk();
   // v8: 本地与生产均从同目录读取；版本号查询参数用于绕过 CDN/SW 缓存
-  const DATA_URL = './recipes_data.json?v=49';
+  const DATA_URL = './recipes_data.json?v=50';
   fetch(DATA_URL)
     .then(r=>{if(!r.ok) throw new Error('Failed to load'); return r.json();})
     .then(d=>{

@@ -215,7 +215,7 @@ for (const token of ['onlyQuotes', 'quoteOnly', 'data-kpi', 'playTimerBeep']) {
 ok(html.includes("{ v:'47.0.0'"), '版本日志缺少 v47.0.0 条目');
 const swJs = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 ok(swJs.includes("ignoreSearch: true"), 'Service Worker 离线数据回退未忽略版本参数');
-ok(swJs.includes("CACHE_NAME = 'cr-v49'"), 'Service Worker 缓存版本未更新到 cr-v49');
+ok(swJs.includes("CACHE_NAME = 'cr-v50'"), 'Service Worker 缓存版本未更新到 cr-v50');
 // v48：今日配餐 / 配一桌
 for (const token of ['mealModal', 'v10Meal', 'mealTopBtn', 'mealGrid', 'mealRebuild', 'mealShop', 'MEAL_SLOTS', 'cbr_meal_plan', 'shopPushDish']) {
   ok(html.includes(token), `v48 配餐能力缺少 ${token}`);
@@ -227,6 +227,13 @@ ok(html.includes('} 1x, ') && html.includes('} 2x'), 'srcset 未同时包含 1x 
 for (const token of ["name:'盐焗'", "name:'风干'", "name:'瓦煲'", "name:'砧板'", "name:'奶酪'", "name:'辣椒'", "name:'小米'"]) {
   ok(html.includes(token), `v49 图鉴资料缺少 ${token}`);
 }
+// v50：手绘 SVG 图标系统（分类 / 朝代 / 品牌），不再使用 emoji 图标
+for (const token of ['id="i-bowl"', 'id="i-meat"', 'id="i-pickle"', 'id="i-era-ancient"', 'id="i-era-modern"', 'CAT_ICON_IDS', 'function svgIcon(']) {
+  ok(html.includes(token), `v50 图标系统缺少 ${token}`);
+}
+ok(!/onerror="this\.parentElement/.test(html), '仍有内联 onerror 注入图标');
+ok(!/const ERA_ICONS=\{[^}]*'🎋'/.test(html), '朝代图标仍为 emoji');
+ok(!/const CAT_ICONS=\{[^}]*'🥩'/.test(html), '分类图标仍为 emoji');
 // v45：静态 HTML 不得出现重复 id（新增面板时曾出现过重复挂载）
 {
   const bodyStart = html.indexOf('<body>');

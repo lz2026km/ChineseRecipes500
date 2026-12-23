@@ -1,8 +1,8 @@
 {
   "name": "chinese-recipes-500",
-  "version": "49.0.0",
+  "version": "50.0.0",
   "private": true,
-  "description": "中华美食千百道 v49.0 - 2282 道中华传统菜谱检索应用",
+  "description": "中华美食千百道 v50.0 - 2282 道中华传统菜谱检索应用",
   "scripts": {
     "start": "node scripts/serve.mjs",
     "normalize": "node scripts/normalize.mjs",
