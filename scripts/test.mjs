@@ -215,7 +215,7 @@ for (const token of ['onlyQuotes', 'quoteOnly', 'data-kpi', 'playTimerBeep']) {
 ok(html.includes("{ v:'47.0.0'"), '版本日志缺少 v47.0.0 条目');
 const swJs = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 ok(swJs.includes("ignoreSearch: true"), 'Service Worker 离线数据回退未忽略版本参数');
-ok(swJs.includes("CACHE_NAME = 'cr-v50'"), 'Service Worker 缓存版本未更新到 cr-v50');
+ok(swJs.includes("CACHE_NAME = 'cr-v51'"), 'Service Worker 缓存版本未更新到 cr-v51');
 // v48：今日配餐 / 配一桌
 for (const token of ['mealModal', 'v10Meal', 'mealTopBtn', 'mealGrid', 'mealRebuild', 'mealShop', 'MEAL_SLOTS', 'cbr_meal_plan', 'shopPushDish']) {
   ok(html.includes(token), `v48 配餐能力缺少 ${token}`);
@@ -234,6 +234,11 @@ for (const token of ['id="i-bowl"', 'id="i-meat"', 'id="i-pickle"', 'id="i-era-a
 ok(!/onerror="this\.parentElement/.test(html), '仍有内联 onerror 注入图标');
 ok(!/const ERA_ICONS=\{[^}]*'🎋'/.test(html), '朝代图标仍为 emoji');
 ok(!/const CAT_ICONS=\{[^}]*'🥩'/.test(html), '分类图标仍为 emoji');
+// v51：徽章相框、工具栏与移动端导航图标
+for (const token of ['id="i-star"', 'id="i-home"', 'id="i-filter"', 'id="i-chart"', 'id="i-book"', 'id="i-gear"', 'id="i-bento"', 'era-card .era-icon']) {
+  ok(html.includes(token), `v51 图标缺少 ${token}`);
+}
+ok(!/class="tab-icon">[^<]/.test(html), '移动端 tab 仍有 emoji 图标');
 // v45：静态 HTML 不得出现重复 id（新增面板时曾出现过重复挂载）
 {
   const bodyStart = html.indexOf('<body>');
