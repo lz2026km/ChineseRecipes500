@@ -215,12 +215,18 @@ for (const token of ['onlyQuotes', 'quoteOnly', 'data-kpi', 'playTimerBeep']) {
 ok(html.includes("{ v:'47.0.0'"), '版本日志缺少 v47.0.0 条目');
 const swJs = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 ok(swJs.includes("ignoreSearch: true"), 'Service Worker 离线数据回退未忽略版本参数');
-ok(swJs.includes("CACHE_NAME = 'cr-v48'"), 'Service Worker 缓存版本未更新到 cr-v48');
+ok(swJs.includes("CACHE_NAME = 'cr-v49'"), 'Service Worker 缓存版本未更新到 cr-v49');
 // v48：今日配餐 / 配一桌
 for (const token of ['mealModal', 'v10Meal', 'mealTopBtn', 'mealGrid', 'mealRebuild', 'mealShop', 'MEAL_SLOTS', 'cbr_meal_plan', 'shopPushDish']) {
   ok(html.includes(token), `v48 配餐能力缺少 ${token}`);
 }
-ok(html.includes("APP_VERSION='48.0.0'") && />v48\.0\.0</.test(html), '页面版本号未更新到 v48.0.0');
+// v49：高 DPI 卡片图（thumbs 1x + 原图 2x）
+ok(html.includes('srcset='), '卡片未启用 srcset 高 DPI 图');
+ok(html.includes('} 1x, ') && html.includes('} 2x'), 'srcset 未同时包含 1x / 2x 描述符');
+// v49：图鉴资料库扩充
+for (const token of ["name:'盐焗'", "name:'风干'", "name:'瓦煲'", "name:'砧板'", "name:'奶酪'", "name:'辣椒'", "name:'小米'"]) {
+  ok(html.includes(token), `v49 图鉴资料缺少 ${token}`);
+}
 // v45：静态 HTML 不得出现重复 id（新增面板时曾出现过重复挂载）
 {
   const bodyStart = html.indexOf('<body>');

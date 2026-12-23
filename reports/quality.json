@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:44:19.593Z",
+  "generatedAt": "2026-12-23T08:46:15.162Z",
   "total": 2282,
   "completeness": {
     "name": {
@@ -376,8 +376,8 @@
   },
   "imageAssetAudit": {
     "files": 2282,
-    "totalMB": 131.5,
-    "avgKB": 59,
+    "totalMB": 194.7,
+    "avgKB": 87.4,
     "nonJpeg": 0,
     "thumbnails": 2282
   },
